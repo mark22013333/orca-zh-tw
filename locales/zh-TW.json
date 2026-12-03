@@ -790,7 +790,7 @@
       "optionLayoutAlt": "ABC 或 U.S. — Option 傳送 Alt/Esc 序列",
       "optionLayoutCompose": "此鍵盤配置使用 Option 輸入 @、€、[、] 等字元",
       "optionLayoutUnknown": "未知的鍵盤配置 — Option 用於輸入組合字元（安全的預設值）",
-      "optionShortcutHint": "選擇「兩者」以使用 Option 快捷鍵、「關閉」以輸入重音字元和符號，或「左／右」讓兩個 Option 鍵各司其職。",
+      "optionShortcutHint": "選擇「兩者」以使用 Option 快速鍵、「關閉」以輸入重音字元和符號，或「左／右」讓兩個 Option 鍵各司其職。",
       "limit": {
         "label": "執行中的終端機數量上限",
         "description": "限制此主機上所有專案中執行中的終端機數量。",
@@ -1241,30 +1241,30 @@
       }
     },
     "shortcuts": {
-      "parseFailed": "無法解析快捷鍵。",
+      "parseFailed": "無法解析快速鍵。",
       "validation": {
-        "invalidFormat": "請使用 Ctrl+Shift+P 或 Cmd+K 這類快捷鍵。",
+        "invalidFormat": "請使用 Ctrl+Shift+P 或 Cmd+K 這類快速鍵。",
         "mixedModifiers": "請使用 Mod 或平台專用的修飾鍵，兩者不可並用。",
         "modifierRequired": "請包含至少一個修飾鍵。",
         "digitKeyRequired": "請選擇 1–9 的數字鍵搭配修飾鍵，例如 Cmd+1 或 Ctrl+1。",
         "modifierOnly": "請按下其他按鍵，不要只按修飾鍵。",
         "invalidBindingValue": "請使用字串、字串陣列、null 或 false。",
         "stringArrayRequired": "請使用字串陣列。",
-        "fileNotObject": "快捷鍵設定檔必須包含 JSON 物件。",
+        "fileNotObject": "快速鍵設定檔必須包含 JSON 物件。",
         "digitIndex": "請選擇 1–9 的數字鍵搭配修飾鍵，例如 Cmd+1 或 Ctrl+1。",
-        "exampleChord": "請使用 Ctrl+Shift+P 或 Cmd+K 這類快捷鍵。",
+        "exampleChord": "請使用 Ctrl+Shift+P 或 Cmd+K 這類快速鍵。",
         "modOrPlatform": "請使用 Mod 或平台專用的修飾鍵，兩者不可並用。",
         "needModifier": "請包含至少一個修飾鍵。",
         "needNonModifier": "請按下其他按鍵，不要只按修飾鍵。"
       },
       "diagnostics": {
         "sectionNotObject": "{{section}} 必須是物件。",
-        "unknownAction": "已忽略未知的快捷鍵動作「{{actionId}}」。",
-        "shortcutIgnored": "已忽略「{{actionId}}」的快捷鍵：{{reason}}",
+        "unknownAction": "已忽略未知的快速鍵動作「{{actionId}}」。",
+        "shortcutIgnored": "已忽略「{{actionId}}」的快速鍵：{{reason}}",
         "platformsNotObject": "platforms 必須是包含 darwin、linux 或 win32 區段的物件。",
         "unknownPlatform": "已忽略未知的平台「{{platform}}」。",
-        "conflictingOverrides": "已忽略互相衝突的自訂快捷鍵：{{actions}}。",
-        "readFailed": "無法讀取快捷鍵設定檔：{{reason}}"
+        "conflictingOverrides": "已忽略互相衝突的自訂快速鍵：{{actions}}。",
+        "readFailed": "無法讀取快速鍵設定檔：{{reason}}"
       },
       "actions": {
         "tab": {
@@ -3429,7 +3429,7 @@
         "de0c2907a1": "遠端 Orca 伺服器",
         "b351014180": "Orca 統計，以及 Claude、Codex、OpenCode、Muse 的 token 分析與 Grok 訂閱用量。",
         "d72a58b5b9": "統計與用量",
-        "dcd0d9b74f": "常用操作的鍵盤快速鍵。",
+        "dcd0d9b74f": "常用操作的快速鍵。",
         "94295ebfb3": "快速鍵",
         "7682607591": "針對 agent 和終端機事件的原生桌面通知。",
         "2eece16ad1": "通知",
@@ -5266,7 +5266,7 @@
               "e4e5fed3b3": "切換附加 Enter",
               "c936c2d6d2": "立即送出，而不只是插入文字。",
               "5fa607d807": "附加 Enter",
-              "767e4be3e3": "Append Enter — 立即執行"
+              "767e4be3e3": "附加 Enter — 立即執行"
             },
             "TerminalQuickCommandDialog": {
               "925b8e0f6e": "進階",
@@ -7596,7 +7596,7 @@
           "5687ab246a": "GitHub",
           "5f83d86d92": "變更記錄",
           "cdc87f897e": "文件",
-          "e565171a7c": "鍵盤快速鍵",
+          "e565171a7c": "快速鍵",
           "4cf5b868d7": "傳送意見回饋",
           "a428c25998": "設定",
           "2991a0106c": "說明",
@@ -9263,7 +9263,7 @@
           }
         },
         "FloatingWorkspacePane": {
-          "3c900e26e5": "無論切換按鈕顯示在何處，鍵盤快速鍵都有效。",
+          "3c900e26e5": "無論切換按鈕顯示在何處，快速鍵都有效。",
           "505001823e": "選擇浮動工作區目錄",
           "81afb79785": "新的浮動終端機分頁會從這裡開始。Markdown 筆記會儲存在由 Orca 管理的浮動工作區中。",
           "41eb95f7f0": "顯示浮動工作區按鈕和面板。",
@@ -10359,7 +10359,7 @@
           "c2ee313198": "透過 SSH 使用既有機器處理檔案、終端機、Git 和工作區。",
           "7686cb5c36": "連線到已儲存的 Orca 伺服器。",
           "8acf3f22e0": "Orca 統計，以及 Claude、Codex、OpenCode、Muse token 分析和 Grok 訂閱使用量。",
-          "a737a4bb22": "常見操作的鍵盤快速鍵。",
+          "a737a4bb22": "常見操作的快速鍵。",
           "23bf7a1ad4": "快速鍵",
           "7210ac09c4": "針對 agent 活動和終端機事件的原生桌面通知。",
           "9907545fa3": "通知",
@@ -10460,7 +10460,7 @@
           "63308571d8": "Orca 優先",
           "c43c7ff5f9": "決定由誰優先攔截快速鍵。",
           "0f55c6f15c": "選擇快速鍵重疊時，由 Orca 或取得焦點的終端機優先處理。",
-          "7d81bebd89": "終端機中的快捷鍵"
+          "7d81bebd89": "終端機中的快速鍵"
         },
         "ShortcutsPane": {
           "4b7ae34062": "。",
@@ -10475,7 +10475,7 @@
           "cb02e00202": "終端機",
           "d8c988dab4": "~/.orca/keybindings.json",
           "shortcutUnavailable": "此快速鍵已無法使用。",
-          "9a3a3ca03d": "鍵盤快速鍵"
+          "9a3a3ca03d": "快速鍵"
         },
         "SourceControlAiActionRecipeDefaults": {
           "2576299196": "引數",
@@ -12396,7 +12396,7 @@
             "7e3fc707aa": "終端機",
             "0ecba9aa5f": "鍵盤",
             "ebd7d81e1d": "選擇快速鍵重疊時，由 Orca 還是作用中的終端機優先。",
-            "d6b5c7dd6d": "終端機中的快捷鍵"
+            "d6b5c7dd6d": "終端機中的快速鍵"
           }
         },
         "ssh": {
@@ -13016,7 +13016,7 @@
           "e27c8d45bf": "診斷已被環境變數停用。"
         },
         "ShortcutCommandBlock": {
-          "retryAfterError": "按下另一組快捷鍵，或按 Esc 取消。",
+          "retryAfterError": "按下另一組快速鍵，或按 Esc 取消。",
           "eb72c52c28": "按下快速鍵，或雙擊修飾鍵（例如 {{value0}}）。Esc 取消。",
           "70b5d25583": "{{value0}} 快速鍵",
           "287e07ddde": "已修改",
@@ -14130,13 +14130,13 @@
         },
         "claudeSubagentNavigation": {
           "title": "Claude 子 agent 導覽",
-          "description": "從側邊欄開啟 Claude 子 agent。此功能會在 Claude 的 keybindings.json 中新增快捷鍵，並在新開啟的 Orca 窗格中載入 Orca mod。需要 Claude 2.1.300+ 和狀態 hook。關閉此功能會移除 Orca 的快捷鍵；你刪除的快捷鍵不會恢復。",
+          "description": "從側邊欄開啟 Claude 子 agent。此功能會在 Claude 的 keybindings.json 中新增快速鍵，並在新開啟的 Orca 窗格中載入 Orca mod。需要 Claude 2.1.300+ 和狀態 hook。關閉此功能會移除 Orca 的快速鍵；你刪除的快速鍵不會恢復。",
           "search": {
             "subagent": "子 agent",
             "navigation": "導覽",
             "plugin": "plugin",
             "mod": "mod",
-            "shortcut": "自訂快速鍵設定快捷鍵"
+            "shortcut": "快速鍵"
           }
         },
         "AppearanceThemeControl": {
@@ -16809,7 +16809,7 @@
                 "655fc3cb5a": "搜尋 worktree、切換分頁、調整設定或啟動新 worktree，全程都可使用鍵盤操作。",
                 "eb5e9e90ec": "知道了",
                 "5221facada": "在任何窗格中聽寫",
-                "5d69275490": "在任何已取得焦點的窗格中開始語音聽寫，再次使用快捷鍵即可停止。",
+                "5d69275490": "在任何已取得焦點的窗格中開始語音聽寫，再次使用快速鍵即可停止。",
                 "24aaad376f": "設定聽寫"
               }
             }
@@ -19760,7 +19760,7 @@
         "PluginCommandReplacementRow": {
           "title": "改為執行 {{value0}}，而非 Orca 的 {{value1}}",
           "conflict": "未採用：最先安裝的 {{value0}} 取代了它",
-          "detail": "適用於其快捷鍵、指令面板與選單。若 plugin 執行失敗，則會執行 Orca 原本的功能。",
+          "detail": "適用於其快速鍵、指令面板與選單。若 plugin 執行失敗，則會執行 Orca 原本的功能。",
           "switch": "使用 {{value0}} 代替 Orca 的 {{value1}}"
         },
         "pluginNameDisambiguation": {
@@ -21222,7 +21222,7 @@
         "export": "將 session 匯出為 HTML",
         "settings": "在終端機中開啟設定",
         "extensions": "在終端機中開啟擴充功能儀表板",
-        "hotkeys": "在終端機中顯示鍵盤快捷鍵",
+        "hotkeys": "在終端機中顯示快速鍵",
         "mcpManage": "管理 MCP 伺服器",
         "agentsTerminal": "在終端機中選擇 agent",
         "sessionsTerminal": "在終端機中切換 session",
@@ -23216,9 +23216,9 @@
     "voice": {
       "unassignedInstruction": "在焦點窗格中開始語音聽寫之前，請先指定聽寫快速鍵。",
       "shortcutInstruction": "將焦點移至終端機、編輯器或 agent prompt，然後按下 <shortcut/> 開始語音聽寫。再次按下 <shortcut/> 即可停止。",
-      "changeInSettings": "隨時可在<link>設定 → 語音</link>中變更模型、聽寫模式或快捷鍵。",
+      "changeInSettings": "隨時可在<link>設定 → 語音</link>中變更模型、聽寫模式或快速鍵。",
       "title": "在任何窗格中使用聽寫",
-      "description": "在任何取得焦點的窗格中開始語音聽寫，再次使用快捷鍵即可停止。",
+      "description": "在任何取得焦點的窗格中開始語音聽寫，再次使用快速鍵即可停止。",
       "cta": "設定聽寫",
       "demoFirstPhrase": "小螢幕上的結帳按鈕會與頁尾重疊。",
       "demoSecondPhrase": "可以新增一個測試嗎？",
@@ -25046,7 +25046,7 @@
       "browser": "瀏覽器",
       "agents": "Agent",
       "otherTerminals": "其他終端機",
-      "privateBytes": "Orca、瀏覽器、agent 與終端機的已認可記憶體"
+      "privateBytes": "Orca、瀏覽器、agent 與終端機已配置的私用記憶體"
     },
     "chatRow": {
       "tooltip": "{{agent}} 聊天，包含在其底下執行的程序"
@@ -28911,9 +28911,9 @@
     "createRow": {
       "label": "新增分頁動作。使用向左與向右鍵選擇；最後一項可自訂此列。",
       "shownLabel": "在 + 選單中",
-      "hiddenHint": "隱藏的項目仍可透過搜尋與快捷鍵開啟。",
+      "hiddenHint": "隱藏的項目仍可透過搜尋與快速鍵開啟。",
       "reset": "重設順序",
-      "allShortcuts": "所有鍵盤快捷鍵…",
+      "allShortcuts": "所有快速鍵…",
       "hiddenLabel": "已隱藏",
       "hiddenEmpty": "將項目拖曳至此以隱藏",
       "locked": "一律顯示",

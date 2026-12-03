@@ -62,6 +62,15 @@ class GlossaryTests(unittest.TestCase):
         self.assertEqual(["term:repository"], self.rules("repo", "存放庫"))
         self.assertEqual(["term:connection"], self.rules("connect", "連接"))
 
+    def test_shortcut_terms_preserve_contextual_choices(self):
+        self.assertEqual(["term:shortcut"], self.rules("Keyboard shortcuts", "捷徑"))
+        self.assertEqual([], self.rules("Shortcut keys", "快速鍵"))
+        self.assertEqual(["term:shortcut"], self.rules("Show the shortcut in the sidebar", "快速鍵"))
+        self.assertEqual([], self.rules("Add a shortcut", "新增捷徑"))
+        self.assertEqual([], self.rules("Press the shortcut", "按下快速鍵"))
+        self.assertEqual(["term:shortcut"], self.rules("Press the shortcut", "按下快捷鍵"))
+        self.assertEqual([], self.rules("Shortcut", "<kbd title='快捷鍵'>`快捷鍵`</kbd>"))
+
     def test_command_line_exception(self):
         self.assertEqual([], self.rules("Command line", "命令列"))
         self.assertEqual(["term:command"], self.rules("Command", "執行命令"))

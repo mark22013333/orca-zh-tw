@@ -11,6 +11,16 @@ from scripts import apply_glossary as glossary
 
 
 class ApplyGlossaryTests(unittest.TestCase):
+    def test_shortcut_normalization_preserves_protected_text(self):
+        self.assertEqual(
+            glossary.normalize_shortcut("`快捷鍵` <kbd>鍵盤快捷鍵</kbd>", "Keyboard shortcut"),
+            "`快捷鍵` <kbd>快速鍵</kbd>",
+        )
+        self.assertEqual(glossary.normalize_shortcut("新增快速鍵", "Add shortcut"), "新增快速鍵")
+        self.assertEqual(
+            glossary.normalize_shortcut("側邊欄快速鍵", "Sidebar shortcut"), "側邊欄捷徑"
+        )
+
     def test_removed_override_does_not_prevent_normalization(self):
         with tempfile.TemporaryDirectory() as directory:
             en = Path(directory) / 'en.json'

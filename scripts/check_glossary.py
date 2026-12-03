@@ -11,6 +11,11 @@ from pathlib import Path
 import re
 import sys
 
+if __package__:
+    from .glossary_terms import PROTECTED, SHORTCUT_ZH, replacement_shortcut, shortcut_term
+else:
+    from glossary_terms import PROTECTED, SHORTCUT_ZH, replacement_shortcut, shortcut_term
+
 ROOT = Path(__file__).resolve().parent.parent
 PACK = ROOT / "locales" / "zh-TW.json"
 
@@ -66,7 +71,6 @@ KEEP_ENGLISH = (
     "rebase", "stage", "stash",
 )
 # Issue、Cookie、品牌及 CLI/API/SSH/VM/WSL/PR/MR 不在大小寫檢查清單。
-PROTECTED = re.compile(r"`+[^`]*`+|\{\{.*?\}\}|\{[A-Za-z_][\w.]*\}|</?[A-Za-z][^>]*>", re.S)
 CASE_RX = re.compile(r"(?<![A-Za-z0-9_\-./`{])(?:" + "|".join(KEEP_ENGLISH) + r")(?![A-Za-z0-9_\-./`}])", re.I)
 CJK = r"\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\U00020000-\U0002fa1f"
 FORMAT_RULES = [
@@ -89,6 +93,11 @@ def check_pair(key, en, zh):
         excerpt = zh[max(0, match.start() - 16):match.end() + 16]
         violations.append({"key": key, "rule": rule, "excerpt": excerpt})
 
+    preferred_shortcut = shortcut_term(source)
+    for match in SHORTCUT_ZH.finditer(text):
+        term = match[0]
+        if term != replacement_shortcut(term, preferred_shortcut):
+            add("term:shortcut", match)
     for rule, english, banned, exception in TERM_RULES:
         if not re.search(r"\b(?:" + english + r")\b", source, re.I):
             continue

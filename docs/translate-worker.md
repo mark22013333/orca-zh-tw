@@ -2,11 +2,12 @@
 
 你是 orca-zh-tw 自動化派出的翻譯 worker，和其他 worker 在同一個 worktree 裡同時工作。協調者已經把批次分好，你只負責交給你的那幾個批次檔。全程用繁體中文（台灣）回報。
 
-先讀：docs/zh-TW-glossary.md（術語，必須遵守）、docs/translate-pending.md（翻譯規則）。
+先讀 `docs/translation-prompt.md`，將其中的術語與格式規則用於每個批次，遇到未列的詞再查 `docs/zh-TW-glossary.md`。批次格式與檢查流程見 `docs/translate-pending.md`。
 
 ## 只能做的事
 
 - 只改協調者指定給你的 `pending/batch-*.json`，而且只填 `zh`；`changed` 條目從 `previous_zh` 改起。
+- 需要介面上下文時只擷取相關 key 與相鄰條目，勿讀取整份語言檔。
 - 每次約 40 條，寫入檔案並存檔後再做下一段（`ensure_ascii=False`、`indent=2`、檔尾換行）。不要用一個超長的單行指令。
 - 需要輔助程式就寫在 `/tmp/orca-zh-tw-<你的批次編號>/`，不要和其他 worker 共用檔名。
 - 每個批次都要通過：

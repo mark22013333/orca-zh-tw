@@ -32,7 +32,7 @@ cat "$FAKE_LOG/prs.json"
 """
 
 FAKE_ORCA = r"""#!/bin/bash
-# 假的 orca：automations runs 依 cursor 回傳 runs.json 的第幾頁；show/edit/run 只回固定內容。
+# 假的 orca：只允許 automations runs，依 cursor 回傳 runs.json 的第幾頁。
 echo "$*" >> "$FAKE_LOG/orca.args"
 case "$1 $2" in
   "automations runs")
@@ -55,13 +55,9 @@ case "$1 $2" in
     esac
     jq -c --argjson p "$page" '{ok: true, result: {runs: .[$p],
       nextCursor: (if $p + 1 < length then "p\($p + 1)" else null end)}}' "$FAKE_LOG/runs.json" ;;
-  "automations show")
-    echo '{"ok":true,"result":{"automation":{"launchSetup":{"extraAgentArgs":"--model gemini-test"}}}}' ;;
-  *) echo '{"ok":true}' ;;
+  *) echo "fake orca: 非預期指令：$*" >&2; exit 64 ;;
 esac
 """
-
-FAKE_PICK = "#!/bin/bash\necho gemini-test\n"
 
 
 def git(*args, cwd=None):
@@ -130,7 +126,7 @@ class OrcaUpdateCheckTests(unittest.TestCase):
 
         bin_dir = root / "bin"
         bin_dir.mkdir()
-        for name, body in (("gh", FAKE_GH), ("orca", FAKE_ORCA), ("pick", FAKE_PICK)):
+        for name, body in (("gh", FAKE_GH), ("orca", FAKE_ORCA)):
             path = bin_dir / name
             path.write_text(body)
             path.chmod(0o755)
@@ -142,7 +138,6 @@ class OrcaUpdateCheckTests(unittest.TestCase):
             "FAKE_AUTOMATION_ID": AUTOMATION_ID,
             "ORCA_ZH_TW_REPO": str(self.work),
             "ORCA_APP": str(self.app),
-            "ORCA_ZH_TW_PICK_MODEL": str(bin_dir / "pick"),
         }
         self.set_prs([])
         self.set_runs([])
@@ -351,8 +346,9 @@ class OrcaUpdateCheckTests(unittest.TestCase):
             run_record(54, "completed", 0.2),
             run_record(53, "dispatch_failed", 0.3),
         ])
-        out = self.assert_dispatches()
-        self.assertIn("模型：gemini-test", out)
+        self.assert_dispatches()
+        args = (self.log / "orca.args").read_text().splitlines()
+        self.assertEqual(args, [f"automations runs --id {AUTOMATION_ID} --limit 100 --json"])
 
 
 @unittest.skipUnless(shutil.which("defaults"), "需要 macOS 的 defaults")

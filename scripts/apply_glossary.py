@@ -11,6 +11,11 @@ import re
 import sys
 from pathlib import Path
 
+if __package__:
+    from .glossary_terms import normalize_shortcut
+else:
+    from glossary_terms import normalize_shortcut
+
 ROOT = Path(__file__).resolve().parent.parent
 PACK = ROOT / "locales" / "zh-TW.json"
 
@@ -156,6 +161,7 @@ def main():
             new = normalize_case(new, source)
         if key in OVERRIDES:
             new = OVERRIDES[key]
+        new = normalize_shortcut(new, source if isinstance(source, str) else "")
         new = CJK_SPACE.sub("", new)
         if new != zh:
             changes.append((key, source, zh, new))

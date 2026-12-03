@@ -2,7 +2,7 @@
 # Orca 自動化的 precheck：本機 Orca 版本比語言包新、沒有還開著的同步 PR、也沒有補翻還在跑時才回傳 0。
 # 回傳 0 = 需要更新（自動化會叫醒 agent）；1 = 不需要；2 = 查不到必要資訊。1、2 都會略過這次排程，不花 agent 額度。
 set -u
-# precheck 的環境不一定載入使用者的 shell 設定，補上 orca、agy、gh、jq 的位置。
+# precheck 的環境不一定載入使用者的 shell 設定，補上 orca、gh、jq 的位置。
 # 補在後面：已經在 PATH 裡的指令優先（測試靠這點換成假的 gh、orca）。
 export PATH="$PATH:/Applications/Orca.app/Contents/Resources/bin:$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin"
 
@@ -11,7 +11,6 @@ APP="${ORCA_APP:-/Applications/Orca.app}"
 AUTOMATION_ID="${ORCA_ZH_TW_AUTOMATION_ID:-3f122394-4962-42b7-a928-5a1048a50ed9}"
 # 補翻 run 狀態卡在執行中超過這麼久就當成異常，不再擋（Orca 沒把狀態改成結束時的保險）。
 RUN_TIMEOUT_HOURS="${ORCA_ZH_TW_RUN_TIMEOUT_HOURS:-3}"
-PICK_MODEL="${ORCA_ZH_TW_PICK_MODEL:-$(dirname "$0")/pick_agy_model.sh}"
 # 自動化紀錄最多翻這麼多頁（每頁 100 筆，一頁約 0.3 秒），避免異常時無限翻頁。
 MAX_RUN_PAGES=200
 . "$(dirname "$0")/sync_lib.sh"
@@ -92,22 +91,4 @@ done <"$runs"
 # 查詢期間同步 PR 可能剛好合併，重讀一次遠端 main 再決定。
 check_version
 echo "需要更新：語言包 $synced → Orca $installed"
-
-# 選 Gemini 模型：High 沒容量就改 Medium。
-# Orca 在 precheck 之前就讀好自動化設定，這裡改 --model 只會影響之後的 run。
-# 所以模型要換時：改設定、略過這次排程、立刻手動啟動一次（手動 run 不跑 precheck，不會無限循環）。
-want=$("$PICK_MODEL") || { echo "選模型失敗，沿用目前設定"; exit 0; }
-current=$(orca automations show "$AUTOMATION_ID" --json 2>/dev/null \
-  | jq -r '.result.automation.launchSetup.extraAgentArgs // ""')
-if [ "$current" = "--model $want" ]; then
-  echo "模型：$want"
-  exit 0
-fi
-if ! orca automations edit "$AUTOMATION_ID" --extra-agent-args="--model $want" --json >/dev/null 2>&1; then
-  echo "無法把模型改成 ${want}，沿用目前設定（${current}）"
-  exit 0
-fi
-# 背景延遲啟動，避免和這次 precheck 搶同一個自動化排程通道。
-nohup sh -c "sleep 15; orca automations run '$AUTOMATION_ID' --json" >/dev/null 2>&1 &
-echo "模型改為 ${want}，略過這次排程並改用手動 run 重新啟動"
-exit 1
+exit 0
