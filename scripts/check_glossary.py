@@ -12,9 +12,9 @@ import re
 import sys
 
 if __package__:
-    from .glossary_terms import PROTECTED, SHORTCUT_ZH, replacement_shortcut, shortcut_term
+    from .glossary_terms import PROTECTED, SHORTCUT_ZH, shortcut_term
 else:
-    from glossary_terms import PROTECTED, SHORTCUT_ZH, replacement_shortcut, shortcut_term
+    from glossary_terms import PROTECTED, SHORTCUT_ZH, shortcut_term
 
 ROOT = Path(__file__).resolve().parent.parent
 PACK = ROOT / "locales" / "zh-TW.json"
@@ -96,7 +96,7 @@ def check_pair(key, en, zh):
     preferred_shortcut = shortcut_term(source)
     for match in SHORTCUT_ZH.finditer(text):
         term = match[0]
-        if term != replacement_shortcut(term, preferred_shortcut):
+        if term.endswith("快捷鍵") or (preferred_shortcut is not None and term != preferred_shortcut):
             add("term:shortcut", match)
     for rule, english, banned, exception in TERM_RULES:
         if not re.search(r"\b(?:" + english + r")\b", source, re.I):

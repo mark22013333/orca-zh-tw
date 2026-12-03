@@ -2,7 +2,22 @@
 
 自動化的提示詞存在 Orca 內部，這份是版本控管用的副本。修改後請同步貼回 Orca 的自動化設定。
 
-排程從 `main` 建立 worktree。precheck 仍指向 `~/Desktop/orca-zh-tw/scripts/orca_update_check.sh`，因此合併後也要快轉該 checkout 的 `main`，才能移除本機舊版 precheck 的模型探測。
+## 部署順序
+
+1. 合併前，先把以下指令存為 Orca 自動化的 precheck，並套用下方提示詞。指令只會執行帶有 OpenCode 版本標記的 precheck。台北時間每小時整點的排程及 150 秒逾時沿用。
+
+   ```sh
+   repo="${ORCA_ZH_TW_REPO:-$HOME/Desktop/orca-zh-tw}"
+   precheck="$repo/scripts/orca_update_check.sh"
+   if ! /usr/bin/grep -Fqx '# orca-zh-tw: opencode-precheck' "$precheck" 2>/dev/null; then
+     echo '本機 checkout 的 precheck 尚未更新，略過這次排程'
+     exit 1
+   fi
+   exec "$precheck"
+   ```
+
+2. 維護者先將 PR 合併到 `main`，接著立即把 `~/Desktop/orca-zh-tw` 的 `main` 快轉到 `origin/main`。確認 checkout 在 `main` 後執行 `git -C ~/Desktop/orca-zh-tw pull --ff-only origin main`。
+3. 對照下一次排程的 precheck 紀錄確認本機版本判斷結果。固定路徑還是舊版時，排程會在執行舊腳本前略過，手動執行也會在準備批次前結束。
 
 ---
 
@@ -22,6 +37,11 @@
      fi
      if ! git cat-file -e origin/main:docs/translation-prompt.md 2>/dev/null; then
        echo "OpenCode 翻譯流程尚未進入 origin/main，略過這次同步"
+       exit 3
+     fi
+     repo="${ORCA_ZH_TW_REPO:-$HOME/Desktop/orca-zh-tw}"
+     if ! /usr/bin/grep -Fqx "# orca-zh-tw: opencode-precheck" "$repo/scripts/orca_update_check.sh" 2>/dev/null; then
+       echo "本機 checkout 的 precheck 尚未更新，略過這次同步"
        exit 3
      fi
    '

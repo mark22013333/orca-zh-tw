@@ -21,6 +21,19 @@ class ApplyGlossaryTests(unittest.TestCase):
             glossary.normalize_shortcut("側邊欄快速鍵", "Sidebar shortcut"), "側邊欄捷徑"
         )
 
+    def test_shortcut_rules_require_one_unambiguous_sense(self):
+        cases = [
+            ("Change the keyboard shortcut.", "變更捷徑。", "變更快速鍵。"),
+            ("Press the shortcut in the sidebar.", "按下側邊欄中的快速鍵。", "按下側邊欄中的快速鍵。"),
+            ("Press the shortcut in the sidebar.", "按下側邊欄中的快捷鍵。", "按下側邊欄中的快捷鍵。"),
+            ("Use the keyboard shortcut or the app shortcut.", "使用快速鍵或應用程式捷徑。", "使用快速鍵或應用程式捷徑。"),
+            ("Compare the keyboard shortcut and the shortcut.", "比較快速鍵與捷徑。", "比較快速鍵與捷徑。"),
+            ("Press the shortcut from keybindings.json.", "按下捷徑。", "按下捷徑。"),
+        ]
+        for source, zh, expected in cases:
+            with self.subTest(source=source, zh=zh):
+                self.assertEqual(glossary.normalize_shortcut(zh, source), expected)
+
     def test_removed_override_does_not_prevent_normalization(self):
         with tempfile.TemporaryDirectory() as directory:
             en = Path(directory) / 'en.json'

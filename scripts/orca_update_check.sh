@@ -1,4 +1,5 @@
 #!/bin/bash
+# orca-zh-tw: opencode-precheck
 # Orca 自動化的 precheck：本機 Orca 版本比語言包新、沒有還開著的同步 PR、也沒有補翻還在跑時才回傳 0。
 # 回傳 0 = 需要更新（自動化會叫醒 agent）；1 = 不需要；2 = 查不到必要資訊。1、2 都會略過這次排程，不花 agent 額度。
 set -u
