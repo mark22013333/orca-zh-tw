@@ -8,6 +8,7 @@ import plistlib
 import shutil
 import subprocess
 import tempfile
+import textwrap
 import time
 import unittest
 from pathlib import Path
@@ -15,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "orca_update_check.sh"
 PREPARE = ROOT / "scripts" / "prepare_update.sh"
+AUTOMATION_DOC = ROOT / "docs" / "automation-prompt.md"
 AUTOMATION_ID = "3f122394-4962-42b7-a928-5a1048a50ed9"
 INSTALLED = "1.4.281"
 SYNCED = "1.4.280"
@@ -32,7 +34,7 @@ cat "$FAKE_LOG/prs.json"
 """
 
 FAKE_ORCA = r"""#!/bin/bash
-# 假的 orca：automations runs 依 cursor 回傳 runs.json 的第幾頁；show/edit/run 只回固定內容。
+# 假的 orca：只允許 automations runs，依 cursor 回傳 runs.json 的第幾頁。
 echo "$*" >> "$FAKE_LOG/orca.args"
 case "$1 $2" in
   "automations runs")
@@ -55,13 +57,9 @@ case "$1 $2" in
     esac
     jq -c --argjson p "$page" '{ok: true, result: {runs: .[$p],
       nextCursor: (if $p + 1 < length then "p\($p + 1)" else null end)}}' "$FAKE_LOG/runs.json" ;;
-  "automations show")
-    echo '{"ok":true,"result":{"automation":{"launchSetup":{"extraAgentArgs":"--model gemini-test"}}}}' ;;
-  *) echo '{"ok":true}' ;;
+  *) echo "fake orca: 非預期指令：$*" >&2; exit 64 ;;
 esac
 """
-
-FAKE_PICK = "#!/bin/bash\necho gemini-test\n"
 
 
 def git(*args, cwd=None):
@@ -130,7 +128,7 @@ class OrcaUpdateCheckTests(unittest.TestCase):
 
         bin_dir = root / "bin"
         bin_dir.mkdir()
-        for name, body in (("gh", FAKE_GH), ("orca", FAKE_ORCA), ("pick", FAKE_PICK)):
+        for name, body in (("gh", FAKE_GH), ("orca", FAKE_ORCA)):
             path = bin_dir / name
             path.write_text(body)
             path.chmod(0o755)
@@ -142,7 +140,6 @@ class OrcaUpdateCheckTests(unittest.TestCase):
             "FAKE_AUTOMATION_ID": AUTOMATION_ID,
             "ORCA_ZH_TW_REPO": str(self.work),
             "ORCA_APP": str(self.app),
-            "ORCA_ZH_TW_PICK_MODEL": str(bin_dir / "pick"),
         }
         self.set_prs([])
         self.set_runs([])
@@ -172,6 +169,55 @@ class OrcaUpdateCheckTests(unittest.TestCase):
         self.assertEqual(code, 1, out)
         self.assertIn("已同步", out)
         self.assertFalse((self.log / "gh.args").exists())
+
+    def test_newer_app_waits_for_new_precheck_after_remote_merge(self):
+        doc = AUTOMATION_DOC.read_text()
+        scheduled = textwrap.dedent(doc.split("```sh\n", 1)[1].split("```", 1)[0])
+        manual = textwrap.dedent(doc.split("```bash\n", 1)[1].split("```", 1)[0])
+        scripts = self.work / "scripts"
+        scripts.mkdir()
+        shutil.copy2(ROOT / "scripts" / "sync_lib.sh", scripts)
+        old = scripts / SCRIPT.name
+        old.write_text('#!/bin/bash\necho legacy >> "$FAKE_LOG/legacy.args"\n')
+        old.chmod(0o755)
+
+        def run(command):
+            return subprocess.run(
+                ["bash", "-c", command], cwd=self.work, env=self.env,
+                capture_output=True, text=True, timeout=60,
+            )
+
+        # 測試設定的本機版本是 INSTALLED，比遠端 main 的 SYNCED 新。
+        result = run(manual)
+        self.assertEqual(result.returncode, 3, result.stderr)
+        self.assertIn("尚未進入 origin/main", result.stdout)
+        result = run(scheduled)
+        self.assertEqual(result.returncode, 1, result.stderr)
+        self.assertIn("precheck 尚未更新", result.stdout)
+
+        # 模擬遠端合併，Desktop checkout 上的 precheck 仍是舊版。
+        (self.work / "docs").mkdir()
+        (self.work / "docs" / "translation-prompt.md").write_text("# glossary\n")
+        git("add", "docs/translation-prompt.md", cwd=self.work)
+        git("-c", "user.name=t", "-c", "user.email=t@example.com", "commit", "-qm", "merge", cwd=self.work)
+        git("push", "-q", "origin", "main", cwd=self.work)
+        for command, skipped in ((scheduled, 1), (manual, 3)):
+            result = run(command)
+            self.assertEqual(result.returncode, skipped, result.stderr)
+            self.assertIn("precheck 尚未更新", result.stdout)
+        self.assertFalse((self.log / "legacy.args").exists())
+        self.assertFalse((self.log / "orca.args").exists())
+
+        # 快轉後才放行，排程只讀 run 紀錄。
+        shutil.copy2(SCRIPT, old)
+        result = run(scheduled)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn(f"需要更新：語言包 {SYNCED} → Orca {INSTALLED}", result.stdout)
+        self.assertEqual(run(manual).returncode, 0)
+        self.assertEqual(
+            (self.log / "orca.args").read_text().splitlines(),
+            [f"automations runs --id {AUTOMATION_ID} --limit 100 --json"],
+        )
 
     def test_downgraded_app_skips(self):
         write_plist(self.app, "1.4.279")
@@ -351,8 +397,9 @@ class OrcaUpdateCheckTests(unittest.TestCase):
             run_record(54, "completed", 0.2),
             run_record(53, "dispatch_failed", 0.3),
         ])
-        out = self.assert_dispatches()
-        self.assertIn("模型：gemini-test", out)
+        self.assert_dispatches()
+        args = (self.log / "orca.args").read_text().splitlines()
+        self.assertEqual(args, [f"automations runs --id {AUTOMATION_ID} --limit 100 --json"])
 
 
 @unittest.skipUnless(shutil.which("defaults"), "需要 macOS 的 defaults")

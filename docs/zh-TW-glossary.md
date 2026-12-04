@@ -70,6 +70,8 @@
 | browser | 瀏覽器 | 202 | 201/202 | |
 | remote／local | 遠端／本機 | 199／195 | 197／189 | 不用「本地」 |
 | settings | 設定 | 183 | 181/183 | |
+| keyboard shortcut／shortcut key／keybinding | 快速鍵 | — | — | 明指按鍵組合時適用 |
+| shortcut | 捷徑 | — | — | 原文只寫 shortcut、介面情境卻指按鍵組合時，列出 key、原文與現譯，交由維護者逐條定案 |
 | server | 伺服器 | 177 | 172/177 | |
 | path | 路徑 | 175 | 130/175 | |
 | review | 審查 | 169 | 143/169 | code review → 程式碼審查 |
@@ -114,7 +116,7 @@
 
 ## 格式規則
 
-1. 只翻譯字串值。key、`{{插值}}`、HTML 標籤、快捷鍵符號（⌘、⇧）、反引號裡的程式碼一律不動。
+1. 只翻譯字串值。key、`{{插值}}`、HTML 標籤、快速鍵符號（⌘、⇧）、反引號裡的程式碼一律不動。
 2. 插值的雙大括號不可改成單大括號，也不可刪除。
 3. 中文與英文、數字之間加半形空格；中文與標點之間不加。
 4. 中文內文用全形標點（，。：；「」）；引號用「」，不用 “”。
@@ -131,7 +133,7 @@
 | `scripts/validate.py` | 依 Orca 語言包載入規則檢查（條目數、深度、長度、保護路徑、佔位符） |
 | `scripts/apply_glossary.py` | 修改術語表後，批次統一既有譯文 |
 
-Orca 改版時由 Orca 的自動化「orca-zh-tw 補翻」每天 09:00 檢查：`scripts/orca_update_check.sh` 發現本機 Orca 比 `locales/orca-version.txt` 新、沒有還開著的同步 PR（同 repo、base 為 `main` 的 `auto/orca-v*` 分支）、也沒有補翻還在執行（派工超過 3 小時仍未結束就不再等）時，才叫 Antigravity 執行 `scripts/prepare_update.sh`、翻譯、合併，並推到 `auto/orca-v<版本>-<時間>-<隨機碼>` 分支開 PR（發布前 `scripts/publish_guard.sh` 會再確認沒有別的 run 已經發布）。分支名稱每次都不同，同版本的 PR 被關掉後下次排程會重新補翻。審查合併後，到 Orca 的 Plugin 頁「重新整理」→「Check for update」安裝。
+Orca 的自動化「orca-zh-tw 補翻」每小時檢查更新。`scripts/orca_update_check.sh` 確認本機 Orca 比 `origin/main` 的語言包新，且沒有尚未關閉的同步 PR 或執行中的補翻，才啟動 OpenCode（`google/gemini-3.8-flash`）。翻譯使用 `docs/translation-prompt.md` 的常用術語，合併後由獨立的 Codex worker 審查。`scripts/publish_guard.sh` 會在發出同步 PR 前再次檢查。分支名稱每次都不同，同版本的 PR 被關掉後下次排程會重新補翻。審查合併後，到 Orca 的 Plugin 頁「重新整理」→「Check for update」安裝。
 
 手動執行的流程（翻譯步驟見 `docs/translate-pending.md`）：
 
@@ -155,6 +157,7 @@ python3 scripts/validate.py $EN $CHROME
 - Document（Markdown 文件）→ 文件；file 仍譯「檔案」
 - distro（WSL、Linux）→ 發行版
 - share：使用者主動分享給別人（連結、授權、artifact）→ 分享；資源被多方同時使用（共用伺服器、共用路徑、repo 內共用設定、記憶體分頁）→ 共用
+- 禁用「快捷鍵」。原文有歧義或一句同時指按鍵組合與介面入口時，由維護者依畫面確認。檢查器仍會回報禁用字形，套用腳本只改寫詞義可唯一判定的條目。
 
 ## 待確認
 
