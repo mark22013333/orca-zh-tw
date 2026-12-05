@@ -129,7 +129,7 @@
       "keptTitleMinimal": "已啟用精簡卡片",
       "keptTitleDisplay": "隨時自訂卡片",
       "keptBodyWithStyle": "隨時可在此處變更「卡片樣式」或「卡片顯示」。",
-      "keptBodyDisplayOnly": "在此處選擇「卡片顯示」下要顯示的內容。"
+      "keptBodyDisplayOnly": "在此處的「卡片顯示」選擇要在卡片上顯示的內容。"
     },
     "revealFiltered": {
       "title": "顯示隱藏的工作區？",
@@ -671,7 +671,7 @@
       "discardDrawingTitle": "捨棄繪圖 (Esc)",
       "positionCenter": "置中",
       "annotateHint": "點選元素 · Shift+點選以多選 · ↑↓ 導覽 DOM",
-      "grabHint": "點選或暫留 · Shift+點選以多選 · ↑↓ 導覽 · C 複製 · S 截圖"
+      "grabHint": "點選或將滑鼠移到元素上 · Shift+點選以多選 · ↑↓ 導覽 · C 複製 · S 截圖"
     },
     "profileCookieClear": {
       "label": "Cookie",
@@ -924,7 +924,7 @@
         "gitBlameToggleDescription": "顯示游標所在行的作者及修改時間距今多久。點擊以開啟 commit。",
         "antigravityToggleDescription": "顯示目前工作區的 Antigravity 訂閱用量。",
         "deepseekToggleDescription": "顯示 DeepSeek API 預付餘額。",
-        "copilotToggleDescription": "顯示你的 GitHub Copilot CLI 帳號剩餘的 AI 額度。"
+        "copilotToggleDescription": "顯示你的 GitHub Copilot CLI 帳號剩餘的 AI 點數。"
       },
       "menuBarIcon": {
         "description": "在 macOS 選單列中保留 Orca 捷徑與活動指示器。",
@@ -1500,7 +1500,7 @@
       "inlineBlameTitle": "行內 git blame",
       "diffFileEncoding": "檔案編碼",
       "diffFileEncodingDescription": "選擇 Git diff 如何顯示以 GBK 等舊版編碼儲存的檔案。",
-      "diffGuessFileEncoding": "猜測檔案編碼",
+      "diffGuessFileEncoding": "嘗試偵測檔案編碼",
       "diffGuessFileEncodingDescription": "開啟 Git diff 時，嘗試偵測非 UTF-8 檔案的編碼。",
       "diffEncodingKeywordDiff": "diff",
       "diffEncodingKeywordEncoding": "編碼",
@@ -14099,7 +14099,7 @@
           },
           "loadFailed": "Orca 無法載入 SSH 主機與未完成的移轉。請重新開啟「設定」再試一次。",
           "outcome": {
-            "live": "未完成：此伺服器上仍有終端機或保留的聊天仍在使用中。請關閉後再試一次。",
+            "live": "未完成：此伺服器上的終端機或已保留的聊天仍在使用中。請關閉後再試一次。",
             "unverifiable": "未完成：Orca 無法確認此伺服器上有哪些項目正在執行。請在可連線至主機時再試一次。",
             "migration": "未完成：移轉至此伺服器的作業尚未完成。請先繼續該作業。",
             "deferred": "尚未完成：伺服器尚未準備好執行此操作。請稍後再試。",
@@ -14419,7 +14419,7 @@
           "keyPlaceholder": "貼上你的 DeepSeek API 金鑰（sk-...）",
           "replace": "取代",
           "save": "儲存",
-          "forgetKey": "忘記金鑰",
+          "forgetKey": "移除已儲存的金鑰",
           "keyHelp": "以唯讀方式對 GET api.deepseek.com/user/balance 執行請求，以顯示你剩餘的 USD 或 CNY 餘額。",
           "balanceTitle": "帳號餘額",
           "balanceDescription": "已連結 DeepSeek API 帳號的即時預付餘額。",
@@ -14441,9 +14441,9 @@
           "signedInFrom": "已登入。Orca 會從 {{source}} 讀取 AI 點數。",
           "signedInGeneric": "已透過這台電腦上的 Copilot CLI 登入。",
           "ghMismatch": "GitHub CLI 已登入為 @{{ghLogin}}；目前使用 @{{copilotLogin}} 的 Copilot CLI 快取。",
-          "signedOut": "在這台電腦上找不到 GitHub Copilot CLI 登入",
+          "signedOut": "這台電腦上找不到 GitHub Copilot CLI 的登入資訊",
           "signedOutHelp": "在終端機中執行 copilot login，然後點擊此處的「重新整理用量」。",
-          "statusLoadFailed": "無法讀取 Copilot CLI 登入",
+          "statusLoadFailed": "無法讀取 Copilot CLI 的登入資訊",
           "refreshUsage": "重新整理用量",
           "usageTitle": "AI 點數",
           "usageDescription": "狀態列會顯示你剩餘的 AI 點數。Chat 與 Completions 會顯示在用量詳細資訊中。",
@@ -20414,7 +20414,7 @@
         "agentCommandNotRunnable": "「設定 → agent」中 {{agent}} 的「指令」必須以 Orca 能找到的程式開頭。不支援變數、管線及其他 shell 語法；請在「環境」設定中設定變數。請修改或重設。",
         "agentCommandFailed": "「設定 → Agents」中 {{agent}} 的指令未能啟動 {{agent}}：{{detail}}。請變更或重設指令。",
         "runtimeNotInstalled": "執行此聊天的電腦上未安裝 {{agent}}。請在最新版本的 Orca 中從聊天安裝它。",
-        "autoPermissionUnavailable": "{{agent}} 在此電腦或帳號上不提供「代我核准」。請選擇其他權限，然後重試你的訊息。",
+        "autoPermissionUnavailable": "{{agent}} 在此電腦或帳號上不提供「代我核准」。請選擇其他權限，再試著傳送這則訊息。",
         "fullAccessAsRoot": "{{agent}} 以 root 身分執行時，無法使用「完整存取權」。請在執行此聊天的電腦上，前往「設定 → agent」為 {{agent}} 選擇其他權限，然後開始新的聊天。",
         "botToolsNeedStatusHooks": "{{agent}} bot 需要 Agent 狀態 hook：這是 bot 工具代表 bot 行事的方式。請在「設定」→「Agent」中為 {{agent}} 開啟此功能，然後開始新聊天。",
         "botToolsGatewayOutdated": "{{agent}} 的 gateway 仍在執行較舊版本的 Orca plugin，因此此 bot 的工具無法代表 bot 行事。請執行 `hermes gateway stop`，然後開始新聊天。",
@@ -21745,7 +21745,7 @@
         "agentUnavailable": "要求使用 {{agent}} · {{reason}}。編輯以選擇 agent。",
         "agentOff": "在 agent 設定中已關閉",
         "pairedComputer": "已配對的電腦",
-        "recover": "檢查建立"
+        "recover": "確認建立結果"
       },
       "usage": {
         "description": "顯示此聊天的 Codex 帳號用量",
@@ -24452,9 +24452,9 @@
         "freshRestarts_other": "{{count}} 個會開始新對話，因為 Orca 不知道它們原本在進行哪個對話。"
       },
       "openSwitcherAria": "開啟 Antigravity 詳細資訊與帳號切換器",
-      "lastReadAgo": "上次讀取於 {{time}}",
+      "lastReadAgo": "上次讀取：{{time}}",
       "notReadYet": "尚未讀取",
-      "notReadYetHint": "在此帳號處於活動狀態時更新"
+      "notReadYetHint": "使用此帳號時更新"
     },
     "claude": {
       "added": "帳號已新增。選取此帳號即可在下次啟動 Claude 時使用。",
@@ -24524,7 +24524,7 @@
         "body_one": "仍有 {{count}} 個 Claude session 正在使用 {{previous}}。重新啟動後，會使用 {{next}} 繼續對話。忙碌中的 session 會停止目前的工作，並立即重新啟動。",
         "body_other": "仍有 {{count}} 個 Claude session 正在使用 {{previous}}。重新啟動後，會使用 {{next}} 繼續每個對話。忙碌中的 session 會停止目前的工作，並立即重新啟動。",
         "restartCount_one": "重新啟動 {{count}} 個 session",
-        "heldBusyAndFresh": "{{count}} 個 session 保持執行（{{busy}} 個工作中，{{fresh}} 個將開始新聊天）。",
+        "heldBusyAndFresh": "{{count}} 個 session 繼續執行（{{busy}} 個正在工作，{{fresh}} 個若重新啟動便會開始新聊天）。",
         "heldBusyOne": "1 個 session 正在工作中並保持執行。",
         "heldBusyOther": "{{count}} 個 session 正在工作中並保持執行。",
         "heldFreshOne": "1 個 session 沒有可繼續的已儲存聊天並保持執行。",
@@ -26471,7 +26471,7 @@
       "hostWaking": "正在喚醒…",
       "agentAsked": "{{bot}} 要求使用 {{agent}}。",
       "agentAskedUnavailable": "{{bot}} 要求使用 {{agent}}，但此電腦無法執行。",
-      "offerUnavailable": "無法在 {{host}} 上接受此提議。請檢查該處的名稱、agent 與帳號。",
+      "offerUnavailable": "無法在 {{host}} 上接受此提議。請在該主機上確認要建立的 bot 名稱、agent 與帳號。",
       "staysBehind": "留在提出提議的主機上"
     },
     "section": {
@@ -28399,7 +28399,7 @@
         "notRouted": "{{service}} 的頁面必須在 {{host}} 對應的 Orca 瀏覽器中開啟。請重新連線至 {{host}}，再重新開始。"
       },
       "pageUnrouted": "無法連上 {{host}} 以在其瀏覽器中開啟此頁面。請重新連線至 {{host}} 後再試一次。",
-      "createBotToConnect": "在 {{host}} 上建立 bot 以連線此處。",
+      "createBotToConnect": "若要串接這項服務，請先在 {{host}} 上建立 bot。",
       "botWorkspaceUnavailable": "此 agent 的工作區目前無法在這裡使用，因此無法在其中開啟頁面。",
       "signIn": {
         "waitingFirst": "請在 {{host}} 對應的 Orca 瀏覽器中，使用 {{host}} 應使用的 Orca 帳號登入。請確認頁面顯示 {{code}}。",
