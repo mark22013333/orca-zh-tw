@@ -1,0 +1,31 @@
+name: 翻譯檢查
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  translation:
+    name: 翻譯檢查與單元測試
+    runs-on: macos-15
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: 檢查語言包與基準
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python3 scripts/check_translation.py --base-ref "$BASE_SHA"
+      - name: 執行既有術語檢查
+        run: python3 scripts/check_glossary.py --pack --en locales/en-baseline.json
+      - name: 執行單元測試
+        run: python3 -m unittest discover -s tests

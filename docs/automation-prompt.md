@@ -62,6 +62,7 @@
 4. 檢查：
    - `python3 scripts/apply_glossary.py "$EN"`（統一大小寫）
    - `python3 scripts/check_glossary.py --pack --en "$EN"` 必須 0 違規
+   - `python3 scripts/check_translation.py --base-ref origin/main` 必須結束碼 0。修正新增錯誤，並移除基準中已修正的項目。警告附上規則與 key 交給維護者判斷。基準的維護方式見 `docs/translate-pending.md`。
    - `python3 scripts/validate.py "$EN" "$CHROME"` 必須「通過」
    - `python3 -m unittest discover -s tests` 必須 OK
 5. **審查**：啟動新的 Codex worker，使用 Codex 預設模型與獨立 session。審查者依 `docs/review-pending.md` 審查 `git diff origin/main -- locales/zh-TW.json`。
@@ -76,7 +77,7 @@
    - orca-plugin.json 的 version 升 minor（例如 1.2.0 → 1.3.0）
    - commit 訊息使用 `feat: 同步 Orca v$VERSION（新增 N、變更 M、清除孤兒 K）`。在 PR 描述記錄翻譯模型及審查者。
    - `git push -u origin "$BRANCH"`
-   - `gh pr create --repo Ming2345345/orca-zh-tw --base main --head "$BRANCH" --title "同步 Orca v$VERSION" --body <內容>`，內容列出：新增／變更／孤兒數、四項檢查結果、**審查報告（審查者、審查條目數、修正清單）**、待確認清單（沒有就寫「無」）。
+   - `gh pr create --repo Ming2345345/orca-zh-tw --base main --head "$BRANCH" --title "同步 Orca v$VERSION" --body <內容>`，內容包含新增／變更／孤兒數、五項檢查結果、**審查報告（審查者、審查條目數、修正清單）**及待確認清單（沒有就寫「無」）。
 
 規則：
 - 絕不 push 到 main、絕不合併 PR、不要改 ~/Desktop/orca 的檔案（prepare_update.sh 切 tag 除外）。
