@@ -394,7 +394,7 @@
         "showInFolder": "在資料夾中顯示"
       },
       "print": {
-        "failed": "無法將頁面另存為 PDF"
+        "failed": "無法將頁面儲存成 PDF"
       }
     },
     "clientHosted": {
@@ -2389,7 +2389,7 @@
     "renderCapOverflow": "另外 {{value0}} 個",
     "seeMore": "檢視更多",
     "filter": {
-      "emptyTitle": "沒有結果符合當前篩選條件",
+      "emptyTitle": "沒有結果符合目前的篩選條件",
       "emptySubtitle": "清除上方篩選條件，或擴大到更多主機和專案。",
       "tabKey": "Tab",
       "label": "篩選",
@@ -3818,7 +3818,7 @@
         "283699bc82": "無法張貼回覆。",
         "d1c0dad471": "-L{{value0}}",
         "31770bef03": "並排",
-        "6e43a16435": "內聯",
+        "6e43a16435": "行內",
         "d00a0a7f8f": "全部收合",
         "3c19ec3069": "全部展開",
         "b0b09778c8": "無法新增審查留言。",
@@ -4446,7 +4446,7 @@
         "a98cbe7664": "團隊",
         "02f67c0d09": "新專案",
         "bdebffcbfe": "為所選團隊建立 Linear 專案。",
-        "1361275ec3": "新建 Linear 專案",
+        "1361275ec3": "新增 Linear 專案",
         "7f3f7b4c18": "描述（選填，markdown）",
         "d3d0998b7d": "新的 GitHub Issue",
         "6244a02f46": "在 Linear 中開啟",
@@ -4486,7 +4486,7 @@
         "e7115334aa": "隱藏 Jira",
         "83bce6be5c": "串接 Jira",
         "b518ae6307": "直接從此處瀏覽、編輯、建立 Jira Issue 並開始工作。",
-        "a150c59da7": "串接你的 Jira 站點",
+        "a150c59da7": "串接你的 Jira 站台",
         "bcdc1330b2": "在 GitLab 中開啟",
         "00b7ffb952": "類型 / 狀態",
         "eb10c32872": "ID",
@@ -4775,7 +4775,7 @@
         "739bda980c": "主要",
         "556e7232ca": "目前",
         "684e8d7bc2": "正在收集你最近的 worktree 與開啟的分頁。",
-        "ff908adfe9": "正在載入跳轉目標",
+        "ff908adfe9": "正在載入可前往的項目",
         "4ee378034d": "跳至...",
         "f7fda8d562": "在 Orca 中建立 worktree 或開啟分頁即可開始。",
         "1628fd7dfa": "沒有使用中的 worktree、設定、操作或開啟的分頁",
@@ -7082,7 +7082,7 @@
           "01c5a15e02": "分享技能",
           "01c5a15e06": "在擁有此技能的電腦上開啟它即可分享。",
           "01c5a15e07": "在分享之前先安裝此技能。",
-          "01c5a15e08": "只能分享主目錄與工作區的技能。",
+          "01c5a15e08": "只能分享個人資料夾與工作區中的技能。",
           "01c5a15e09": "已從其他來源選擇了具有此名稱的技能。"
         },
         "skill-install-progress-state": {
@@ -7111,7 +7111,7 @@
           "heading": "技能資料夾"
         },
         "sourceKind": {
-          "home": "主目錄",
+          "home": "個人資料夾",
           "workspace": "工作區",
           "bundled": "內建",
           "plugin": "Plugin"
@@ -8284,7 +8284,7 @@
         },
         "HostSectionHeaderMenu": {
           "5b8b4b6a01": "需要更新伺服器",
-          "9b3c1d2e44": "需要更新客戶端",
+          "9b3c1d2e44": "需要更新用戶端",
           "2c29e2de68": "連線失敗",
           "bf07aee59e": "中斷連線失敗",
           "7f1a2b3c4d": "{{value0}} 可連線",
@@ -8937,7 +8937,7 @@
           "b3ad629640": "僅在企業 VPN 或代理因 HTTP/2 協定錯誤而中斷更新下載時使用。重新啟動後會影響所有 Electron 網路連線。",
           "6627e75c92": "說明 HTTP/1.1 相容性",
           "e9506d3377": "HTTP/1.1 相容性",
-          "8b7a8df299": "供技術支援排查問題用的底層替代方案。",
+          "8b7a8df299": "供技術支援疑難排解用的底層替代方案。",
           "8d8d8ac599": "相容性",
           "network": "網路",
           "networkDescription": "適用於代理與企業環境的應用程式層級網路路由。"
@@ -9717,7 +9717,7 @@
         "MobilePane": {
           "dd3cd78d04": "使用 Orca 行動版掃描",
           "ee56f1c7e4": "當你離開行動版時",
-          "3939fd062c": "撤銷裝置會立即斷開連線。",
+          "3939fd062c": "撤銷裝置的授權會立即中斷連線。",
           "254a6d09e4": "已配對",
           "e778ecb209": "或將此代碼貼到行動版中：",
           "310924ad2c": "使用 Orca 行動版掃描此 QR Code。每個代碼都會建立一個唯一的裝置 token。",
@@ -11432,10 +11432,10 @@
             "meta": "meta",
             "statusBarUsageFormat": {
               "title": "用量格式",
-              "description": "使用佔位符自訂狀態列中各供應商的用量顯示格式。",
+              "description": "使用預留位置自訂狀態列中各供應商的用量顯示格式。",
               "format": "格式",
               "template": "範本",
-              "placeholder": "佔位符"
+              "placeholder": "預留位置"
             },
             "37e6b58b0e": "UI 縮放",
             "931c53cd16": "Claude 用量",
@@ -11764,7 +11764,7 @@
             "9af7a518db": "角色",
             "791fefc0b0": "角落",
             "65df471ab2": "動畫",
-            "9f5609bfb8": "浮層",
+            "9f5609bfb8": "浮動顯示",
             "2a33975d72": "吉祥物",
             "b54cea709b": "夥伴",
             "051203d37c": "寵物",
@@ -12649,9 +12649,9 @@
             "77201c0bb2": "在終端機中輸入時隱藏滑鼠游標。",
             "f25d948664": "邊距",
             "b2f52cb96c": "間距",
-            "e8baf0d12c": "內邊距",
-            "4655567c37": "終端機網格周圍的垂直內邊距（以像素為單位）。",
-            "75691e4911": "終端機網格周圍的水平內邊距（以像素為單位）。",
+            "e8baf0d12c": "內距",
+            "4655567c37": "終端機網格周圍的垂直邊距（單位：像素）。",
+            "75691e4911": "終端機網格周圍的水平邊距（單位：像素）。",
             "6c2f9f05c8": "vibrancy",
             "4f7f8f28ca": "透明度",
             "f6dd9ff606": "背景",
@@ -12737,7 +12737,7 @@
             "13f6310dd3": "選擇深色模式下使用的終端機主題。",
             "f036794286": "使用中",
             "846a7a1204": "窗格",
-            "d1fa00a9cb": "懸停",
+            "d1fa00a9cb": "滑鼠停留",
             "b5116e7b12": "跟隨",
             "f5d1e3d472": "焦點",
             "17cc3ea102": "將滑鼠游標停留在終端機窗格上即可啟用，無需點選。對應 Ghostty 的 focus-follows-mouse 設定。選取與視窗切換仍保持安全。",
@@ -13173,7 +13173,7 @@
         },
         "ShortcutCommandBlock": {
           "retryAfterError": "按下另一組快速鍵，或按 Esc 取消。",
-          "eb72c52c28": "按下快速鍵，或雙擊修飾鍵（例如 {{value0}}）。Esc 取消。",
+          "eb72c52c28": "按下快速鍵，或連按兩下修飾鍵（例如 {{value0}}）。按 Esc 取消。",
           "70b5d25583": "{{value0}} 快速鍵",
           "287e07ddde": "已修改",
           "3c83cd7d1c": "已停用",
@@ -13641,7 +13641,7 @@
           "statusSkillRequired": "需要技能",
           "statusUnavailable": "狀態無法使用",
           "statusIncomplete": "需要設定",
-          "collapseSetup": "收起 {{provider}} 設定步驟",
+          "collapseSetup": "收合 {{provider}} 設定步驟",
           "expandSetup": "顯示 {{provider}} 設定步驟",
           "statusUnverified": "無法驗證",
           "d2d9e9707b": "在任務中隱藏"
@@ -14160,7 +14160,7 @@
           "behindNoTemplate": "執行的 Orca 伺服器版本無法由此應用程式更新；此建置版本沒有適用於此主機的伺服器。",
           "behindMigrating": "執行 Orca 伺服器，該伺服器將在其專案移轉完成後更新。",
           "behindCheckFailed": "執行 Orca 伺服器；Orca 無法檢查其版本是否落後於此應用程式。",
-          "runtimeNoexec": "此主機不允許從 ~/.orca-remote 執行程式，因此 Orca 無法在該處啟動其伺服器。這通常表示主目錄掛載時啟用了 noexec。請要求該主機的管理員允許在該處執行程式，然後再次連線。",
+          "runtimeNoexec": "此主機不允許從 ~/.orca-remote 執行程式，因此 Orca 無法在該處啟動伺服器。這通常是因為個人資料夾以 noexec 選項掛載。請主機管理員允許在該處執行程式，然後重新連線。",
           "setupContactLost": "Orca 在設定其伺服器時與此主機失去連線。該主機上的任何項目均未停止。請再次連線以繼續。",
           "reassurance": "在 {{host}} 上執行，透過你自己的 SSH 連線存取。你的程式碼與檔案會保留在原處。只有 Orca 的專案、分頁與終端機清單會移轉至 {{host}}。",
           "refusedBlockedReason": "Orca 尚未在此主機上設定。{{reason}}",
@@ -14345,7 +14345,7 @@
           "typographyKw": "typography",
           "fontSizeDesc": "檔案編輯器與 diff 檢視的基礎大小。留空則跟隨終端機字型大小。",
           "sizeKw": "size",
-          "fontWeightDesc": "檔案編輯器與 diff 檢視的粗細。留空為常規粗細（400）。",
+          "fontWeightDesc": "設定檔案編輯器和 diff 檢視的字重。留空時使用一般字重（400）。",
           "weightKw": "weight",
           "boldKw": "bold",
           "lineHeightDesc": "以編輯器字型大小倍數表示的行距；8 或以上的值會被視為像素。留空或設為 0 表示自動行距。",
@@ -14393,7 +14393,7 @@
             "windows": "用量期間百分比",
             "reset": "距離重設的時間，例如 3h 15m",
             "resetAt": "重設時刻，例如 20:50",
-            "optional": "內部佔位符為空時省略",
+            "optional": "只要其中一個預留位置沒有內容，就會省略該區段",
             "namedUsagePools": "具名用量池，例如 Antigravity 與 Cursor 方案額度池"
           }
         },
@@ -17559,7 +17559,7 @@
           "c8ac7868e6": "檔名",
           "b6ed807cc6": "名稱",
           "description": "為檔案命名並選擇資料夾。",
-          "674b046582": "另存為",
+          "674b046582": "另存新檔",
           "nameEmpty": "名稱不得為空",
           "nameHasSeparators": "名稱不得包含路徑分隔符號",
           "folderEmpty": "資料夾路徑不得為空",
@@ -17677,7 +17677,7 @@
           "8f2d0f5a91": "通過",
           "4c8e1b2d73": "失敗",
           "91a4c7e2b0": "已取消",
-          "2f6d8a1c45": "已超時",
+          "2f6d8a1c45": "已逾時",
           "7b3e9d4f12": "已跳過",
           "5a1c8e3d67": "中性",
           "3d9f2b8e14": "待處理",
@@ -18530,8 +18530,8 @@
         },
         "webauthn": {
           "account": {
-            "fallback": "通行密鑰",
-            "title": "選擇通行密鑰",
+            "fallback": "通行金鑰",
+            "title": "選擇通行金鑰",
             "description": "選擇要與此安全金鑰搭配使用的帳號。",
             "site": "網站",
             "cancel": "取消"
@@ -18551,7 +18551,7 @@
           "77e96bded6": "星期"
         },
         "AutomationPromptDisclosure": {
-          "showLess": "收起",
+          "showLess": "顯示較少",
           "showMore": "顯示更多",
           "copied": "已複製",
           "copyFailed": "複製失敗",
@@ -20512,7 +20512,7 @@
       "writeNotice": {
         "notDoneReadHistory": "無法載入此聊天的歷史記錄。",
         "notDoneSend": "你的訊息未傳送。",
-        "tryAgainComposerSend": "請重新發送。",
+        "tryAgainComposerSend": "請再傳送一次。",
         "messageNotSaved": "無法儲存你的訊息。",
         "notDoneStop": "Agent 未停止。",
         "notDoneStopTask": "背景工作未停止。",
@@ -22201,9 +22201,9 @@
       },
       "webhookSetup": {
         "heading": "設定 webhook",
-        "keyAndSecret": "金鑰與簽署密鑰",
+        "keyAndSecret": "金鑰與簽章金鑰",
         "copiedReceipt": "✓ 網址已複製",
-        "signingSecret": "簽署密鑰",
+        "signingSecret": "簽章金鑰",
         "addSecret": "新增…",
         "noSecret": "無",
         "sampleCall": "範例呼叫",
@@ -22666,7 +22666,7 @@
         "linkPreviewsTitle": "連結預覽",
         "linkPreviewsCopy": "將游標停留在網頁連結上時，會顯示預覽卡片。Orca 會擷取網頁來建立預覽，因此該網站會收到這項請求。",
         "linkPreviewsSearchUnfurl": "展開連結預覽",
-        "linkPreviewsSearchHover": "懸停卡片",
+        "linkPreviewsSearchHover": "滑鼠停留預覽",
         "composerSpellcheckTitle": "拼字檢查與自動校正",
         "composerSpellcheckCopy": "在訊息輸入框中為拼錯的字加上底線，並套用系統文字替換。關閉後，兩者只會在這裡停用，不影響全系統設定。",
         "composerSpellcheckSearchSpelling": "拼字檢查",
@@ -23671,7 +23671,7 @@
       "slackMemory": "已記下供下次參考：在小螢幕斷點檢查設定。",
       "savedToMemory": "已儲存至記憶",
       "slackReady": "可供審查。",
-      "slackPrTitle": "#1284 讓設定頁面支援響應式版面",
+      "slackPrTitle": "#1284 讓設定頁面採用回應式版面",
       "slackPrBody": "桌面版與行動版的版面配置，並更新螢幕截圖測試。",
       "slackPrFiles": "6 個檔案",
       "checksPassed": "檢查通過",
@@ -24141,7 +24141,7 @@
       "openCodeDatabaseBusy": "{{label}} 目前正在寫入 {{name}}，因此已略過其歷史記錄。下次重新整理時會再次讀取。",
       "openCodeDatabaseUnreadable": "無法讀取 {{name}} 中的 {{label}} 歷史記錄：{{detail}}",
       "openCodeWslDatabaseUnsupported": "目前還無法從 Windows 搜尋 WSL 內的 {{label}} session。",
-      "openCodeWriteAheadLogUnreadable": "無法讀取 {{name}} 中的 {{label}} 歷史記錄。在此檔案系統上，無法以唯讀方式開啟其預寫式日誌。請正常結束 {{label}}，將日誌寫入磁碟。",
+      "openCodeWriteAheadLogUnreadable": "無法讀取 {{name}} 中的 {{label}} 歷史記錄。此檔案系統無法以唯讀模式開啟該資料庫的預寫式記錄。請正常結束 {{label}}，讓記錄寫入磁碟。",
       "wslTranscriptFsSlow": "由於存取檔案系統耗時過長，WSL 對話紀錄檔案暫時無法使用。請稍後再試一次；若問題持續發生，請重新啟動 Orca。",
       "wslTranscriptFsCapacity": "由於已有太多檔案系統請求正在等候，暫時無法搜尋 WSL 對話紀錄。請稍後再試一次；若問題持續發生，請重新啟動 Orca。",
       "wslTranscriptFsProcessFailed": "由於檔案系統輔助程序失敗（{{detail}}），WSL 對話紀錄檔案暫時無法使用。請稍後再試一次；若問題持續發生，請重新啟動 Orca。",
@@ -26042,7 +26042,7 @@
         "mergeRequestTitleUnreadable": "無法讀取目前的 MR 標題",
         "rateLimited": "GitLab API 速率受限。請稍候幾分鐘再試一次。",
         "issuePermissionDenied": "你沒有編輯此 Issue 的權限。請檢查 GitLab token 的權限範圍。",
-        "jobLogPermissionDenied": "無權限讀取 GitLab 作業日誌。",
+        "jobLogPermissionDenied": "無權限讀取 GitLab 作業記錄。",
         "jobProjectNotFound": "找不到此作業所屬的 GitLab 專案。",
         "jobLogFailed": "無法載入作業記錄：{{detail}}"
       }
@@ -26089,7 +26089,7 @@
       },
       "workbench": {
         "title": "工作台",
-        "lede": "將你的終端機設定帶進 Orca，再分割窗格，讓伺服器、測試、日誌和 agent 並排執行。"
+        "lede": "將你的終端機設定帶進 Orca，再分割窗格，讓伺服器、測試和 agent 並排執行，同時查看記錄。"
       },
       "review": {
         "title": "程式碼審查",
@@ -26112,7 +26112,7 @@
       },
       "terminal": {
         "name": "終端機",
-        "description": "同時查看 agent、測試和開發日誌。"
+        "description": "同時查看 agent、測試和開發記錄。"
       },
       "editor": {
         "name": "編輯器",
@@ -26890,8 +26890,8 @@
         "change": "變更…",
         "add": "新增簽章…",
         "key": "URL 或標頭中的金鑰",
-        "generated": "{{sender}} 簽章，使用其簽章密鑰",
-        "pasted": "{{sender}} 簽章，使用你的 {{sender}} 密鑰"
+        "generated": "{{sender}} 簽章，使用其簽章金鑰",
+        "pasted": "{{sender}} 簽章，使用你提供的 {{sender}} 簽章金鑰"
       },
       "starts": "啟動",
       "onlyWhen": "僅當",
@@ -26937,26 +26937,26 @@
       "noCalls": "尚無呼叫。",
       "cancel": "取消",
       "secret": {
-        "saved": "已儲存簽章密鑰",
-        "generatedTitle": "簽章密鑰已就緒",
+        "saved": "已儲存簽章金鑰",
+        "generatedTitle": "簽章金鑰已就緒",
         "generatedNote": "將它複製到 {{sender}} 的 webhook 設定中。從現在起，呼叫必須附帶其簽章。",
         "done": "完成",
-        "copied": "已複製密鑰",
-        "copy": "複製密鑰",
-        "changeTitle": "變更簽章密鑰",
-        "addTitle": "新增簽章密鑰",
-        "note": "Orca 接著只會接受使用此密鑰簽署的呼叫，因此單憑外洩的 URL 無法啟動「{{automation}}」。",
+        "copied": "已複製金鑰",
+        "copy": "複製金鑰",
+        "changeTitle": "變更簽章金鑰",
+        "addTitle": "新增簽章金鑰",
+        "note": "之後 Orca 只會接受以這把金鑰簽署的呼叫，因此即使 URL 外洩，光憑網址也無法啟動「{{automation}}」。",
         "sender": "傳送端",
-        "generateNote": "Orca 會產生此密鑰。接著由你將它複製到 {{sender}}。",
-        "mode": "密鑰來源",
+        "generateNote": "Orca 會產生這把金鑰，接著請將它複製到 {{sender}}。",
+        "mode": "金鑰來源",
         "modeGenerate": "由 Orca 產生",
-        "modePaste": "貼上傳送端的密鑰",
-        "pasteNote": "傳送端提供自己的密鑰時使用此選項。",
-        "paste": "{{sender}} 密鑰",
-        "generate": "產生密鑰",
+        "modePaste": "貼上傳送端的金鑰",
+        "pasteNote": "如果傳送端已提供金鑰，請選用這個選項。",
+        "paste": "{{sender}} 金鑰",
+        "generate": "產生金鑰",
         "save": "儲存",
-        "change": "簽章密鑰：{{sender}} · 變更…",
-        "add": "新增簽章密鑰…"
+        "change": "簽章金鑰：{{sender}} · 變更…",
+        "add": "新增簽章金鑰…"
       },
       "paused": "已暫停 webhook",
       "resumed": "已恢復 webhook",
@@ -27530,7 +27530,7 @@
         "paste": "在 Composio 中開啟專案設定，再開啟 Webhooks 並貼上位址。",
         "open": "開啟 Composio",
         "done": "完成",
-        "doneNote": "接著 Orca 會啟用 {{trigger}} 並儲存 Composio 的簽章密鑰。"
+        "doneNote": "接著 Orca 會啟用 {{trigger}} 並儲存 Composio 的簽章金鑰。"
       },
       "disconnectTitle": "中斷串接 {{app}}？",
       "disconnectNote": "{{bot}} 將無法再使用 {{app}}。你隨時都可以重新串接。",
