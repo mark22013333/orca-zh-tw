@@ -32,11 +32,16 @@ python3 scripts/check_glossary.py --batch "$BATCH" --json
 ```bash
 python3 scripts/sync_catalog.py apply --en "$EN" --in pending/batch-001.json --in pending/batch-002.json
 python3 scripts/check_glossary.py --pack --en "$EN"
+python3 scripts/check_translation.py --base-ref origin/main
 python3 scripts/validate.py "$EN" \
   '/Users/ming/Desktop/orca/src/shared/plugins/languages/plugin-translatable-chrome.ts'
 ```
 
 `apply` 會略過英文已變更、插值不一致或超過 8,192 字元的條目，並逐條列出原因；被略過的條目要退回給翻譯 agent 重做。
+
+`check_translation.py` 使用 repo 內的兩份語言檔，逐項回報新增錯誤與爭議詞警告。新增錯誤須修正後重跑。遇到同一原文的多種譯法或疑似漏句，先對照介面語境與完整原文。若情境確實需要例外，在 PR 中交由維護者確認。
+
+既有問題登記在 `scripts/translation-baseline.json`。檢查器回報基準項目已無問題時，刪除該 key 底下對應的規則 ID。若該 key 已無規則 ID，移除整個 key。與 `origin/main` 比對時，基準只能縮小。警告保留原譯，附上 key 與原文供維護者判斷。規則與修法集中在 `scripts/translation-rules.json`。
 
 交付報告應記錄批次路徑、完成與未完成條目數、檢查結果，並在最後列出「待確認」（沒有則寫「無」）。全包檢查若發現其他批次的既有問題，記錄 key 及規則並回報，不要擅自擴大修改範圍。
 
