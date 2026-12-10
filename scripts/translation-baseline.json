@@ -1,5 +1,6 @@
 {
   "accounts.antigravity.apiKeyReplace": ["consistency"],
+  "accounts.antigravity.locationGlobal": ["consistency", "untranslated"],
   "accounts.claude.signInAgain": ["consistency"],
   "accounts.claude.usageSignInLabel": ["consistency"],
   "accounts.hostSignIn.copyCode": ["consistency"],
@@ -296,6 +297,7 @@
   "auto.components.settings.managedServers.row.notNow": ["consistency"],
   "auto.components.settings.managedServers.search.keywordSsh": ["consistency"],
   "auto.components.settings.mobile.emulator.search.9595354cff": ["consistency"],
+  "auto.components.settings.mobile.pane.search.d0c89bc4a9": ["consistency", "untranslated"],
   "auto.components.settings.notifications.search.ssh": ["consistency"],
   "auto.components.settings.orcaAccount.relayDescription": ["consistency"],
   "auto.components.settings.repository.search.5e9445bbfd": ["consistency"],
