@@ -20,6 +20,7 @@ else:
 ROOT = Path(__file__).resolve().parent.parent
 RULES = ROOT / "scripts/translation-rules.json"
 BASELINE = ROOT / "scripts/translation-baseline.json"
+RETAINED_ENGLISH = ROOT / "scripts/translation-retained-english.json"
 CJK = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\U00020000-\U0002fa1f]")
 SHORTCUT_VARIANT = re.compile(r"(?:鍵盤)?快速鍵|捷徑")
 
@@ -148,7 +149,8 @@ def normalize_bare_shortcut(translation, visible_translation):
     return translation
 
 
-def audit(english, chinese, rules):
+def audit(english, chinese, rules, *, retained_english=None):
+    retained_english = retained_english or {}
     findings = set()
     counts = Counter()
     groups = defaultdict(list)
@@ -162,15 +164,19 @@ def audit(english, chinese, rules):
             findings.update((key, rule["id"]) for rule in missing if en.strip())
             continue
         zh = chinese[key]
+        # 只有核准的條目沿用完全相同的原文時，才略過這兩項檢查。
+        retains_english = en == zh and en == retained_english.get(key, {}).get("source")
         source, target = visible(en), visible(zh)
         preferred_shortcut = shortcut_term(source)
         for rule in individual:
+            if retains_english and rule["kind"] == "untranslated":
+                continue
             if check_pair(rule, key, en, zh, source, target, preferred_shortcut):
                 if rule["kind"] == "shortcut-count":
                     counts[rule["id"]] += 1
                 else:
                     findings.add((key, rule["id"]))
-        if en.strip() and zh.strip() and consistency:
+        if consistency and not retains_english and en.strip() and zh.strip():
             if BARE_SHORTCUT.search(EXPLICIT_SHORTCUT.sub(" ", source)):
                 # 原文有歧義時，兩個譯名視為相等，同句其他用詞仍比對。
                 zh = normalize_bare_shortcut(zh, target)
@@ -250,7 +256,9 @@ def main(argv=None):
         rules = load_rules()
         english = flatten(read_json(ROOT / "locales/en-baseline.json"))
         chinese = flatten(read_json(ROOT / "locales/zh-TW.json"))
-        findings, counts = audit(english, chinese, rules)
+        findings, counts = audit(
+            english, chinese, rules, retained_english=read_json(RETAINED_ENGLISH)
+        )
         if args.list_findings:
             by_key = defaultdict(list)
             for key, rule_id in sorted(findings):

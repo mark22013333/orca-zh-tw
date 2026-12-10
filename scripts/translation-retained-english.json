@@ -1,0 +1,54 @@
+{
+  "accounts.antigravity.locationGlobal": {
+    "source": "global",
+    "reason": "GCP 位置欄位的預留位置，提示使用者可照填的有效值。"
+  },
+  "auto.components.settings.AccountsPane.3c92b0d31c": {
+    "source": "general",
+    "reason": "MiniMax 用量模型欄位的預留位置，提示使用者可照填的模型名稱。"
+  },
+  "auto.components.settings.ExperimentalPane.appRail.title": {
+    "source": "App rail",
+    "reason": "實驗性功能的顯示名稱，沿用 Orca 文件與介面提示中的名稱。"
+  },
+  "auto.components.settings.experimental.search.appRail.title": {
+    "source": "App rail",
+    "reason": "實驗性功能的設定搜尋名稱，與功能顯示名稱一致。"
+  },
+  "auto.components.settings.mobile.pane.search.d0c89bc4a9": {
+    "source": "overlay",
+    "reason": "行動版網路設定搜尋詞，指覆蓋網路（overlay network）。"
+  },
+  "bots.chats.home": {
+    "source": "Home Chat",
+    "reason": "Bot 的固定聊天名稱，與重開聊天及歷史記錄提示一致。"
+  },
+  "bots.items.homeChat": {
+    "source": "Home Chat",
+    "reason": "Bot 項目中的固定聊天名稱，與聊天清單的名稱一致。"
+  },
+  "settings.bots.lookAround.title": {
+    "source": "Look around",
+    "reason": "Bot 主動查看已串接服務的功能名稱，沿用 Bot 活動中的名稱。"
+  },
+  "settings.bots.soul": {
+    "source": "Soul",
+    "reason": "Bot 設定中的專名，對應 SOUL.md。"
+  },
+  "settings.project.connectors.awsTitle": {
+    "source": "AWS Secrets Manager",
+    "reason": "產品名稱，保留原文。"
+  },
+  "settings.project.connectors.opTitle": {
+    "source": "1Password",
+    "reason": "產品名稱，保留原文。"
+  },
+  "settings.project.secrets.providerAws": {
+    "source": "AWS Secrets Manager",
+    "reason": "產品名稱，保留原文。"
+  },
+  "settings.project.secrets.providerOnePassword": {
+    "source": "1Password",
+    "reason": "產品名稱，保留原文。"
+  }
+}
