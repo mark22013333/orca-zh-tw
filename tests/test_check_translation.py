@@ -48,6 +48,41 @@ class TranslationRulesTest(unittest.TestCase):
             with self.subTest(value=value):
                 self.assertEqual(self.audit(rule_id, {"item": "Open"}, {"item": value})[0], {("item", rule_id)})
 
+    def test_retained_english_is_limited_to_listed_keys(self):
+        exemptions = checker.read_json(checker.RETAINED_ENGLISH)
+        for key, entry in exemptions.items():
+            with self.subTest(key=key):
+                en = {key: entry["source"], "unlisted": entry["source"]}
+                findings, _ = checker.audit(en, en, self.rules, retained_english=exemptions)
+                self.assertEqual(findings, {("unlisted", "untranslated")})
+
+    def test_retained_english_does_not_influence_consistency(self):
+        exemptions = checker.read_json(checker.RETAINED_ENGLISH)
+        key = "accounts.antigravity.locationGlobal"
+        english = dict.fromkeys((key, "translated", "unlisted"), "global")
+        chinese = {**english, "translated": "全域"}
+        findings, _ = checker.audit(english, chinese, self.rules, retained_english=exemptions)
+        self.assertEqual(findings, {("unlisted", "untranslated"), ("unlisted", "consistency")})
+
+    def test_retained_english_requires_exact_source_and_target(self):
+        exemptions = checker.read_json(checker.RETAINED_ENGLISH)
+        key = "accounts.antigravity.locationGlobal"
+        for source, target in (("Global", "Global"), ("Global", "global"), ("global", "other"), ("global", "")):
+            with self.subTest(source=source, target=target):
+                findings, _ = checker.audit({key: source}, {key: target}, self.rules, retained_english=exemptions)
+                self.assertEqual(findings, {(key, "untranslated")})
+
+        english = {"a": "Global", key: "Global"}
+        chinese = {"a": "全域", key: "Global"}
+        findings, _ = checker.audit(english, chinese, self.rules, retained_english=exemptions)
+        self.assertEqual(findings, {(key, "untranslated"), (key, "consistency")})
+
+    def test_retained_english_still_requires_translation_entry(self):
+        exemptions = checker.read_json(checker.RETAINED_ENGLISH)
+        key = "accounts.antigravity.locationGlobal"
+        findings, _ = checker.audit({key: "global"}, {}, self.rules, retained_english=exemptions)
+        self.assertEqual(findings, {(key, "missing")})
+
     def test_simplified_language_name_exemption_is_exact(self):
         rule_id = "simplified"
         key = "settings.appearance.language.chinese"
