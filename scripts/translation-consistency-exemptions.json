@@ -1,0 +1,467 @@
+{
+  "accounts.hostSignIn.copyCode": {
+    "source": "Copy code",
+    "target": "複製驗證碼",
+    "reason": "登入驗證流程的複製驗證碼按鈕，不同於程式碼區塊的「複製程式碼」。"
+  },
+  "auto.components.GitHubItemDialog.dc1ca081a8": {
+    "source": "Open",
+    "target": "開啟中",
+    "reason": "GitHub Issue／PR 的開啟狀態（相對於已關閉），不同於「開啟」動作按鈕。"
+  },
+  "auto.components.JiraIssueWorkspace.38839801e8": {
+    "source": "Copy key",
+    "target": "複製 key",
+    "reason": "複製 Jira Issue 編號（issue key），不同於 Webhook 的「複製金鑰」。"
+  },
+  "auto.components.PullRequestPage.7b8f6bf6d8": {
+    "source": "Open",
+    "target": "開啟中",
+    "reason": "PR 頁面的開啟狀態（相對於已關閉），不同於「開啟」動作按鈕。"
+  },
+  "auto.components.TaskPage.b73717af92": {
+    "source": "Next",
+    "target": "下一頁",
+    "reason": "分頁控制器的下一頁按鈕，不同於導覽的「下一步」。"
+  },
+  "auto.components.artifacts.ArtifactListFilterMenu.anyExpiry": {
+    "source": "Any",
+    "target": "不限",
+    "reason": "到期時間篩選的不限期限選項，不同於一般條件的「任何」。"
+  },
+  "auto.components.automations.AutomationCustomCronPanel.2d82246d23": {
+    "source": "Day",
+    "target": "日",
+    "reason": "Cron 排程的日期欄位（每月幾日），不同於間隔單位「天」。"
+  },
+  "auto.components.automations.AutomationDetail.active": {
+    "source": "Active",
+    "target": "啟用中",
+    "reason": "自動化排程的啟用狀態（相對於「已暫停」），不同於帳號或工作區的「使用中」。"
+  },
+  "auto.components.automations.ExternalAutomationManagers.3d58d5b67d": {
+    "source": "No",
+    "target": "沒有",
+    "reason": "句首限定詞（與「找到自動化。」組成完整句子），不同於是非值的「否」。"
+  },
+  "auto.components.automations.ExternalAutomationManagers.b3feba84c7": {
+    "source": "Active",
+    "target": "啟用中",
+    "reason": "外部自動化的啟用狀態（相對於「已暫停」），不同於帳號或工作區的「使用中」。"
+  },
+  "auto.components.automations.automationPageParts.never": {
+    "source": "Never",
+    "target": "從未",
+    "reason": "表示過去從未執行過，不同於設定項目的「永不」。"
+  },
+  "auto.components.automations.listGroups.active": {
+    "source": "Active",
+    "target": "啟用中",
+    "reason": "自動化清單分組的啟用狀態（相對於「已暫停」），不同於「使用中」。"
+  },
+  "auto.components.browser-pane.markup.drawHintBadge": {
+    "source": "New",
+    "target": "新功能",
+    "reason": "瀏覽器標註提示的新功能徽章，不同於「新增」動作按鈕。"
+  },
+  "auto.components.editor.EditorViewToggle.4d6ccb7ba6": {
+    "source": "Source",
+    "target": "原始碼",
+    "reason": "Markdown 編輯器的原始碼檢視模式，不同於資料「來源」。"
+  },
+  "auto.components.emulator.pane.emulator.pane.toolbar.e7a0d1897e": {
+    "source": "Home",
+    "target": "主畫面",
+    "reason": "手機模擬器的主畫面按鈕，不同於介面「首頁」。"
+  },
+  "auto.components.feature.wall.ConnectIntegrationsList.list_end": {
+    "source": ", and ",
+    "target": "，以及",
+    "reason": "列舉整合清單末項的連接詞，不同於 Webhook 條件篩選的「，且」。"
+  },
+  "auto.components.feature.wall.WorkbenchAnimatedVisual.9923847785": {
+    "source": "Read",
+    "target": "讀取",
+    "reason": "功能展示動畫中的檔案讀取動作，不同於收件匣的「已讀」。"
+  },
+  "auto.components.github.pr.merge.state.bf5e4c6c92": {
+    "source": "Blocked",
+    "target": "已阻擋",
+    "reason": "GitHub PR 合併條件被阻擋的狀態，不同於 agent 或更新的「受阻」。"
+  },
+  "auto.components.issueCopy.keyCopied": {
+    "source": "Key copied",
+    "target": "已複製索引鍵",
+    "reason": "複製 Jira Issue 索引鍵的提示，不同於 Webhook 的「已複製金鑰」。"
+  },
+  "auto.components.jira.connect.dialog.63ce735809": {
+    "source": "Connect",
+    "target": "串接",
+    "reason": "依術語表規則 #13，Jira 外部整合服務使用「串接」，網路連線才用「連線」。"
+  },
+  "auto.components.onboarding.IntegrationsStep.c91a5782f1": {
+    "source": "Connected",
+    "target": "已串接",
+    "reason": "依術語表規則 #13，外部整合服務使用「已串接」，網路連線才用「已連線」。"
+  },
+  "auto.components.right.sidebar.FileExplorerRow.a06551beee": {
+    "source": "Enter",
+    "target": "進入",
+    "reason": "檔案總管進入資料夾的動作，不同於鍵盤按鍵「Enter」。"
+  },
+  "auto.components.right.sidebar.PortsPanel.c9d106547a": {
+    "source": "Forward",
+    "target": "轉發",
+    "reason": "連接埠轉發動作，不同於瀏覽器導覽的「前進」。"
+  },
+  "auto.components.right.sidebar.gitlab.mr.merge.state.4ecc0d90ee": {
+    "source": "Blocked",
+    "target": "已阻擋",
+    "reason": "GitLab MR 合併條件被阻擋的狀態，不同於 agent 或更新的「受阻」。"
+  },
+  "auto.components.settings.agents.search.ff8de8a2ad": {
+    "source": "display",
+    "target": "顯示器",
+    "reason": "Linux／X11 顯示器設定搜尋詞，不同於動詞「顯示」。"
+  },
+  "auto.components.settings.bitbucket.credentials.dialog.connect": {
+    "source": "Connect",
+    "target": "串接",
+    "reason": "依術語表規則 #13，Bitbucket 外部整合服務使用「串接」，網路連線才用「連線」。"
+  },
+  "auto.components.settings.bitbucket.credentials.dialog.connectFailed": {
+    "source": "Connection failed",
+    "target": "串接失敗",
+    "reason": "依術語表規則 #13，Bitbucket 外部整合服務使用「串接失敗」，網路連線才用「連線失敗」。"
+  },
+  "auto.components.settings.bitbucket.integration.card.connect": {
+    "source": "Connect",
+    "target": "串接",
+    "reason": "依術語表規則 #13，Bitbucket 外部整合服務使用「串接」，網路連線才用「連線」。"
+  },
+  "auto.components.settings.cli.source.control.integration.cards.statusConnected": {
+    "source": "Connected",
+    "target": "已串接",
+    "reason": "依術語表規則 #13，原始檔控制整合服務使用「已串接」，網路連線才用「已連線」。"
+  },
+  "auto.components.settings.general.search.markdownSourceKw": {
+    "source": "source",
+    "target": "原始碼",
+    "reason": "Markdown 原始碼檢視的設定搜尋關鍵字，不同於資料「來源」。"
+  },
+  "auto.components.settings.jira.integration.card.statusConnected": {
+    "source": "Connected",
+    "target": "已串接",
+    "reason": "依術語表規則 #13，Jira 外部整合服務使用「已串接」，網路連線才用「已連線」。"
+  },
+  "auto.components.settings.jira.integration.card.statusNotConnected": {
+    "source": "Not connected",
+    "target": "未串接",
+    "reason": "依術語表規則 #13，Jira 外部整合服務使用「未串接」，網路連線才用「未連線」。"
+  },
+  "auto.components.settings.task.tracker.integration.cards.disconnect_all": {
+    "source": "Disconnect",
+    "target": "中斷串接",
+    "reason": "依術語表規則 #13，任務來源外部整合服務使用「中斷串接」，網路連線才用「中斷連線」。"
+  },
+  "auto.components.settings.task.tracker.integration.cards.statusConnected": {
+    "source": "Connected",
+    "target": "已串接",
+    "reason": "依術語表規則 #13，任務來源整合服務使用「已串接」，網路連線才用「已連線」。"
+  },
+  "auto.components.settings.task.tracker.integration.cards.statusNotConnected": {
+    "source": "Not connected",
+    "target": "未串接",
+    "reason": "依術語表規則 #13，任務來源外部整合服務使用「未串接」，網路連線才用「未連線」。"
+  },
+  "auto.components.settings.terminal.search.6eaf7ee0e4": {
+    "source": "cursor",
+    "target": "游標",
+    "reason": "終端機游標設定的搜尋關鍵字，不同於編輯器產品名稱「cursor」。"
+  },
+  "auto.components.settings.token.source.control.integration.cards.statusConnected": {
+    "source": "Connected",
+    "target": "已串接",
+    "reason": "依術語表規則 #13，原始檔控制整合服務使用「已串接」，網路連線才用「已連線」。"
+  },
+  "auto.components.settings.voice.pane.search.064a9bd94a": {
+    "source": "hold",
+    "target": "按住",
+    "reason": "按住快速鍵進行語音聽寫的搜尋詞，不同於連線「保留」。"
+  },
+  "auto.components.sidebar.SidebarNav.c86d83b5c3": {
+    "source": "New",
+    "target": "新功能",
+    "reason": "側邊欄導覽項目的新功能徽章，不同於「新增」動作按鈕。"
+  },
+  "auto.components.sidebar.WorkspaceKanbanSettingsMenu.34f03eb0de": {
+    "source": "Board settings",
+    "target": "看板設定",
+    "reason": "工作區看板設定（對應同元件「工作區看板設定」），不同於 Agent 儀表板的「儀表板設定」。"
+  },
+  "auto.components.skills.sourceKind.home": {
+    "source": "Home",
+    "target": "個人資料夾",
+    "reason": "技能來源為使用者家目錄（~/），不同於介面「首頁」。"
+  },
+  "auto.components.status.bar.AccountSwitchList.left": {
+    "source": "Left",
+    "target": "剩餘",
+    "reason": "帳號額度剩餘量（與「已使用」並列），不同於方向「左」。"
+  },
+  "auto.components.status.bar.CaffeinateStatusSegment.active": {
+    "source": "Active",
+    "target": "生效中",
+    "reason": "防止休眠功能的狀態，與同元件的「未生效」成對。"
+  },
+  "auto.components.status.bar.CaffeinateStatusSegment.inactive": {
+    "source": "Inactive",
+    "target": "未生效",
+    "reason": "防止休眠功能的未生效狀態，與同元件的「生效中」成對，不同於工作區「閒置」。"
+  },
+  "auto.components.tab.bar.tab.create.menu.options.14965cc123": {
+    "source": "mobile",
+    "target": "手機",
+    "reason": "依術語表規則 #11，手機模擬器分頁搜尋關鍵字用「手機」，Orca 行動 App 用「行動版」。"
+  },
+  "auto.lib.agent.catalog.9e2a9bb87b": {
+    "source": "Continue",
+    "target": "Continue",
+    "reason": "AI 程式開發 agent 產品名稱，保留英文，不同於「繼續」動作按鈕。"
+  },
+  "bots.apps.category.monitoring": {
+    "source": "Monitoring",
+    "target": "監控",
+    "reason": "應用程式分類名稱（名詞），不同於側邊欄狀態「監控中」。"
+  },
+  "bots.automations.next": {
+    "source": "Next",
+    "target": "下一次",
+    "reason": "自動化排程的下一次執行時間，不同於導覽的「下一步」。"
+  },
+  "bots.chats.newTag": {
+    "source": "New",
+    "target": "新",
+    "reason": "Bot 聊天清單的新項目標籤，不同於「新增」動作按鈕。"
+  },
+  "bots.composio.connect": {
+    "source": "Connect",
+    "target": "串接",
+    "reason": "依術語表規則 #13，Composio 外部整合服務使用「串接」，網路連線才用「連線」。"
+  },
+  "bots.composio.connected": {
+    "source": "Connected",
+    "target": "已串接",
+    "reason": "依術語表規則 #13，Composio 外部整合服務使用「已串接」，網路連線才用「已連線」。"
+  },
+  "bots.composio.disconnect": {
+    "source": "Disconnect",
+    "target": "中斷串接",
+    "reason": "依術語表規則 #13，Composio 外部整合服務使用「中斷串接」，網路連線才用「中斷連線」。"
+  },
+  "bots.composio.reconnect": {
+    "source": "Reconnect",
+    "target": "重新串接",
+    "reason": "依術語表規則 #13，Composio 外部整合服務使用「重新串接」，網路連線才用「重新連線」。"
+  },
+  "bots.discord.account.disconnect": {
+    "source": "Disconnect",
+    "target": "中斷串接",
+    "reason": "依術語表規則 #13，Discord 外部整合服務使用「中斷串接」，網路連線才用「中斷連線」。"
+  },
+  "bots.github.account.reconnect": {
+    "source": "Reconnect",
+    "target": "重新串接",
+    "reason": "依術語表規則 #13，GitHub 外部整合服務使用「重新串接」，網路連線才用「重新連線」。"
+  },
+  "bots.google.disconnect.confirm": {
+    "source": "Disconnect",
+    "target": "中斷串接",
+    "reason": "依術語表規則 #13，Google 外部整合服務使用「中斷串接」，網路連線才用「中斷連線」。"
+  },
+  "bots.linear.account.reconnect": {
+    "source": "Reconnect",
+    "target": "重新串接",
+    "reason": "依術語表規則 #13，Linear 外部整合服務使用「重新串接」，網路連線才用「重新連線」。"
+  },
+  "bots.settingsPage.active": {
+    "source": "Active",
+    "target": "啟用中",
+    "reason": "Bot 的啟用狀態，不同於帳號或工作區的「使用中」。"
+  },
+  "bots.templates.stateNotConnected": {
+    "source": "Not connected",
+    "target": "未串接",
+    "reason": "依術語表規則 #13，外部整合服務範本狀態使用「未串接」，網路連線才用「未連線」。"
+  },
+  "bots.upNext.newCount": {
+    "source": "{{count}} new",
+    "target": "{{count}} 項新建議",
+    "reason": "Bot 建議區塊計數（與同元件「{{count}} 項新建議」一致），不同於一般「{{count}} 個新項目」。"
+  },
+  "bots.webhooks.status.orphaned": {
+    "source": "Not connected",
+    "target": "未串接",
+    "reason": "依術語表規則 #13，Webhook 外部整合狀態使用「未串接」，網路連線才用「未連線」。"
+  },
+  "browser.annotatePalette.positionTop": {
+    "source": "Top",
+    "target": "上",
+    "reason": "標註色盤位置簡寫（與「中」「左」「右」成組），不同於活動列位置「頂部」。"
+  },
+  "browser.grabToast.cutElements_one": {
+    "source": "Cut",
+    "target": "已剪下",
+    "reason": "剪下元素後的通知提示（過去式，與複數「已剪下 {{count}} 個元素」一致），不同於「剪下」動作按鈕。"
+  },
+  "components.agentNotes.targetSelected": {
+    "source": "selected",
+    "target": "所選",
+    "reason": "插值於「無法確認 {{target}} agent 的狀態。」中作定語，不同於篩選狀態「已選擇」。"
+  },
+  "components.bots.toolSignIn.address": {
+    "source": "Address",
+    "target": "網址",
+    "reason": "登入頁面的網址欄位，不同於網路主機「位址」。"
+  },
+  "components.contextualTours.badgeNew": {
+    "source": "New",
+    "target": "新功能",
+    "reason": "功能導覽的新功能徽章，不同於「新增」動作按鈕。"
+  },
+  "components.native-chat.botCreateOffer.created": {
+    "source": "Created",
+    "target": "已建立",
+    "reason": "Bot 建立完成後的狀態標示，不同於排序欄位的「建立時間」。"
+  },
+  "components.native-chat.composer.previewSteer": {
+    "source": "Steer",
+    "target": "引導方向",
+    "reason": "輸入區預覽標籤（與「引導已排入佇列」一致），不同於佇列訊息按鈕「立即傳送」。"
+  },
+  "components.native-chat.composer.thinking": {
+    "source": "Thinking",
+    "target": "思考",
+    "reason": "輸入區思考模式開關標籤，不同於即時執行狀態「思考中」。"
+  },
+  "components.native-chat.connectorOffer.connected": {
+    "source": "Connected",
+    "target": "已串接",
+    "reason": "依術語表規則 #13，外部服務串接使用「已串接」，網路連線才用「已連線」。"
+  },
+  "components.native-chat.newRowsMarker": {
+    "source": "New",
+    "target": "新",
+    "reason": "聊天訊息列的新訊息分隔標記，不同於「新增」動作按鈕。"
+  },
+  "components.native-chat.notices.plan": {
+    "source": "Plan",
+    "target": "計畫",
+    "reason": "Agent 的計畫模式名稱，不同於訂閱計費「方案」。"
+  },
+  "components.native-chat.queuedMessages.moreRows": {
+    "source": "+{{value0}} more",
+    "target": "+{{value0}} 則",
+    "reason": "排隊訊息計數搭配量詞「則」，不同於一般項目的「個」。"
+  },
+  "components.native-chat.tool.row.read": {
+    "source": "Read",
+    "target": "已讀取",
+    "reason": "工具執行列的過去式狀態（與「已執行」並列），不同於收件匣的「已讀」。"
+  },
+  "components.settings.voice.cleanup.title": {
+    "source": "Cleanup",
+    "target": "整理",
+    "reason": "語音聽寫的 AI 文字整理設定（與同元件「AI 整理」一致），不同於 VM 資源「清理」。"
+  },
+  "components.settings.workspaceCleanup.listSeparator": {
+    "source": ", ",
+    "target": "、",
+    "reason": "繁體中文條件清單的頓號分隔符，不同於英文／混合清單的「, 」。"
+  },
+  "featureTips.eyebrowNew": {
+    "source": "New",
+    "target": "新功能",
+    "reason": "功能提示卡片的新功能標示，不同於「新增」動作按鈕。"
+  },
+  "resourceManager.memory": {
+    "source": "Memory",
+    "target": "記憶體",
+    "reason": "資源管理員的系統記憶體欄位，不同於 Bot 的「記憶」。"
+  },
+  "resourceManager.pty.binding": {
+    "source": "Tab",
+    "target": "分頁",
+    "reason": "終端機程序所綁定的分頁欄位，不同於鍵盤按鍵「Tab」。"
+  },
+  "settings.about.channel.title": {
+    "source": "Channel",
+    "target": "發行管道",
+    "reason": "軟體更新的發行管道，不同於 Slack／聊天「頻道」。"
+  },
+  "settings.about.servers.failedCount": {
+    "source": "{{value0}} failed",
+    "target": "{{value0}} 台失敗",
+    "reason": "主機／伺服器計數搭配量詞「台」，不同於一般項目的「個」。"
+  },
+  "settings.about.status.notes": {
+    "source": "Notes",
+    "target": "發行說明",
+    "reason": "關於頁面的版本發行說明連結，不同於工作區「筆記」。"
+  },
+  "settings.appearance.worktreeCardStyle.minimal": {
+    "source": "Minimal",
+    "target": "精簡",
+    "reason": "Worktree 卡片的精簡顯示風格，不同於推理強度的「最低」。"
+  },
+  "settings.bots.active": {
+    "source": "Active",
+    "target": "啟用中",
+    "reason": "Bot 設定頁的啟用狀態，不同於帳號或工作區的「使用中」。"
+  },
+  "settings.bots.memoryTabs.history": {
+    "source": "History",
+    "target": "記錄",
+    "reason": "Bot 記憶分頁的歷史變更記錄，不同於瀏覽器的「瀏覽記錄」。"
+  },
+  "settings.bots.slackConnected": {
+    "source": "Connected",
+    "target": "已串接",
+    "reason": "依術語表規則 #13，Slack 外部整合服務使用「已串接」，網路連線才用「已連線」。"
+  },
+  "settings.bots.soulRead": {
+    "source": "Read",
+    "target": "閱讀",
+    "reason": "閱讀 Bot 的 Soul 說明文件動作，不同於收件匣的「已讀」。"
+  },
+  "settings.notifications.dockUnreadBadge.search.badge": {
+    "source": "badge",
+    "target": "標記",
+    "reason": "macOS Dock 未讀標記的設定搜尋詞，不同於專案「徽章」。"
+  },
+  "settings.project.connectors.disconnect": {
+    "source": "Disconnect",
+    "target": "中斷串接",
+    "reason": "依術語表規則 #13，外部服務串接使用「中斷串接」，網路連線才用「中斷連線」。"
+  },
+  "taskProviders.jira.connectionFailed": {
+    "source": "Connection failed",
+    "target": "串接失敗",
+    "reason": "依術語表規則 #13，Jira 外部整合服務使用「串接失敗」，網路連線才用「連線失敗」。"
+  },
+  "taskProviders.linear.connect": {
+    "source": "Connect",
+    "target": "串接",
+    "reason": "依術語表規則 #13，Linear 外部整合服務使用「串接」，網路連線才用「連線」。"
+  },
+  "taskProviders.linear.connectionFailed": {
+    "source": "Connection failed",
+    "target": "串接失敗",
+    "reason": "依術語表規則 #13，Linear 外部整合服務使用「串接失敗」，網路連線才用「連線失敗」。"
+  },
+  "wslMove.orchestrator.move": {
+    "source": "Move",
+    "target": "移轉",
+    "reason": "依術語表，WSL／主機搬遷使用「移轉」，不同於一般項目「移動」。"
+  }
+}

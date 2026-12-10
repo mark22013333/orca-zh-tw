@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RULES = ROOT / "scripts/translation-rules.json"
 BASELINE = ROOT / "scripts/translation-baseline.json"
 RETAINED_ENGLISH = ROOT / "scripts/translation-retained-english.json"
+CONSISTENCY_EXEMPTIONS = ROOT / "scripts/translation-consistency-exemptions.json"
 CJK = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\U00020000-\U0002fa1f]")
 SHORTCUT_VARIANT = re.compile(r"(?:鍵盤)?快速鍵|捷徑")
 
@@ -149,8 +150,29 @@ def normalize_bare_shortcut(translation, visible_translation):
     return translation
 
 
-def audit(english, chinese, rules, *, retained_english=None):
+def read_consistency_exemptions(data):
+    if not isinstance(data, dict):
+        raise ValueError("一致性例外清單必須是 key 對應物件的 JSON 物件")
+    exemptions = {}
+    for key, entry in data.items():
+        if not isinstance(entry, dict):
+            raise ValueError(f"一致性例外格式有誤：{key}")
+        source = entry.get("source")
+        target = entry.get("target")
+        reason = entry.get("reason")
+        if (
+            not isinstance(source, str) or not source.strip()
+            or not isinstance(target, str) or not target.strip()
+            or not isinstance(reason, str) or not reason.strip()
+        ):
+            raise ValueError(f"一致性例外缺少原文、譯文或理由：{key}")
+        exemptions[key] = {"source": source, "target": target, "reason": reason}
+    return exemptions
+
+
+def audit(english, chinese, rules, *, retained_english=None, consistency_exemptions=None):
     retained_english = retained_english or {}
+    consistency_exemptions = consistency_exemptions or {}
     findings = set()
     counts = Counter()
     groups = defaultdict(list)
@@ -166,6 +188,8 @@ def audit(english, chinese, rules, *, retained_english=None):
         zh = chinese[key]
         # 只有核准的條目沿用完全相同的原文時，才略過這兩項檢查。
         retains_english = en == zh and en == retained_english.get(key, {}).get("source")
+        exemption = consistency_exemptions.get(key, {})
+        exempt_from_consistency = en == exemption.get("source") and zh == exemption.get("target")
         source, target = visible(en), visible(zh)
         preferred_shortcut = shortcut_term(source)
         for rule in individual:
@@ -176,7 +200,7 @@ def audit(english, chinese, rules, *, retained_english=None):
                     counts[rule["id"]] += 1
                 else:
                     findings.add((key, rule["id"]))
-        if consistency and not retains_english and en.strip() and zh.strip():
+        if consistency and not retains_english and not exempt_from_consistency and en.strip() and zh.strip():
             if BARE_SHORTCUT.search(EXPLICIT_SHORTCUT.sub(" ", source)):
                 # 原文有歧義時，兩個譯名視為相等，同句其他用詞仍比對。
                 zh = normalize_bare_shortcut(zh, target)
@@ -257,7 +281,11 @@ def main(argv=None):
         english = flatten(read_json(ROOT / "locales/en-baseline.json"))
         chinese = flatten(read_json(ROOT / "locales/zh-TW.json"))
         findings, counts = audit(
-            english, chinese, rules, retained_english=read_json(RETAINED_ENGLISH)
+            english,
+            chinese,
+            rules,
+            retained_english=read_json(RETAINED_ENGLISH),
+            consistency_exemptions=read_consistency_exemptions(read_json(CONSISTENCY_EXEMPTIONS)),
         )
         if args.list_findings:
             by_key = defaultdict(list)

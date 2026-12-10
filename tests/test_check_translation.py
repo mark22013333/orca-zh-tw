@@ -124,6 +124,81 @@ class TranslationRulesTest(unittest.TestCase):
         self.assertEqual(self.audit(rule_id, {"a": "Shortcut", "b": "Shortcut"},
                                     {"a": "新增快速鍵", "b": "移除捷徑"})[0], {("b", rule_id)})
 
+    def test_consistency_exemptions_are_limited_to_listed_keys(self):
+        exemptions = checker.read_consistency_exemptions({
+            "listed": {"source": "Memory", "target": "記憶體", "reason": "硬體記憶體，不同於 bot 記憶。"},
+        })
+        english = {"a": "Memory", "listed": "Memory", "unlisted": "Memory"}
+        chinese = {"a": "記憶", "listed": "記憶體", "unlisted": "記憶體"}
+        findings, _ = checker.audit(english, chinese, self.rules, consistency_exemptions=exemptions)
+        self.assertEqual(findings, {("unlisted", "consistency")})
+
+    def test_consistency_exemptions_do_not_influence_majority(self):
+        exemptions = checker.read_consistency_exemptions({
+            "a": {"source": "Memory", "target": "記憶體", "reason": "硬體記憶體。"},
+            "b": {"source": "Memory", "target": "記憶體", "reason": "硬體記憶體。"},
+        })
+        english = {"a": "Memory", "b": "Memory", "c": "Memory", "d": "Memory"}
+        chinese = {"a": "記憶體", "b": "記憶體", "c": "記憶", "d": "記憶"}
+        findings, _ = checker.audit(english, chinese, self.rules, consistency_exemptions=exemptions)
+        self.assertFalse(findings)
+
+    def test_consistency_exemptions_require_exact_source_and_target(self):
+        exemptions = checker.read_consistency_exemptions({
+            "mem": {"source": "Memory", "target": "記憶體", "reason": "硬體記憶體。"},
+        })
+        # 原文變更時例外失效
+        findings, _ = checker.audit(
+            {"a": "Memories", "mem": "Memories"},
+            {"a": "記憶", "mem": "記憶體"},
+            self.rules,
+            consistency_exemptions=exemptions,
+        )
+        self.assertEqual(findings, {("mem", "consistency")})
+        # 譯文變更時例外失效
+        findings, _ = checker.audit(
+            {"a": "Memory", "mem": "Memory"},
+            {"a": "記憶", "mem": "內存空間"},
+            self.rules,
+            consistency_exemptions=exemptions,
+        )
+        self.assertEqual(findings, {("mem", "consistency"), ("mem", "mainland:內存")})
+
+    def test_consistency_exemptions_still_enforce_other_rules(self):
+        exemptions = checker.read_consistency_exemptions({
+            "mem": {"source": "Memory", "target": "內存", "reason": "測試用。"},
+        })
+        findings, _ = checker.audit(
+            {"a": "Memory", "mem": "Memory"},
+            {"a": "記憶", "mem": "內存"},
+            self.rules,
+            consistency_exemptions=exemptions,
+        )
+        self.assertEqual(findings, {("mem", "mainland:內存")})
+        findings, _ = checker.audit(
+            {"mem": "Memory"},
+            {},
+            self.rules,
+            consistency_exemptions=exemptions,
+        )
+        self.assertEqual(findings, {("mem", "missing")})
+
+    def test_invalid_consistency_exemptions_are_rejected(self):
+        for malformed in (
+            [],
+            {"a": "bad"},
+            {"a": {"source": "", "target": "記憶體", "reason": "理由"}},
+            {"a": {"source": "Memory", "target": " ", "reason": "理由"}},
+            {"a": {"source": "Memory", "target": "記憶體", "reason": ""}},
+            {"a": {"source": "Memory", "target": "記憶體"}},
+        ):
+            with self.subTest(malformed=malformed), self.assertRaises(ValueError):
+                checker.read_consistency_exemptions(malformed)
+
+    def test_consistency_exemptions_file_is_valid(self):
+        exemptions = checker.read_consistency_exemptions(checker.read_json(checker.CONSISTENCY_EXEMPTIONS))
+        self.assertIsInstance(exemptions, dict)
+
 
 class TranslationBaselineTest(unittest.TestCase):
     @classmethod

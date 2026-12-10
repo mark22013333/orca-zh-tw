@@ -1,63 +1,9 @@
 {
-  "accounts.hostSignIn.copyCode": [
-    "consistency"
-  ],
   "activityInbox.openInBotMacHint": [
     "mainland:點擊"
   ],
   "activityInbox.openInBotOtherHint": [
     "mainland:點擊"
-  ],
-  "auto.components.GitHubItemDialog.dc1ca081a8": [
-    "consistency"
-  ],
-  "auto.components.PullRequestPage.4b8ae7303f": [
-    "consistency"
-  ],
-  "auto.components.PullRequestPage.7b8f6bf6d8": [
-    "consistency"
-  ],
-  "auto.components.PullRequestPage.closePullRequestFailed": [
-    "consistency"
-  ],
-  "auto.components.PullRequestPage.reopenPullRequestFailed": [
-    "consistency"
-  ],
-  "auto.components.PullRequestPage.resolvedCommentBy": [
-    "consistency"
-  ],
-  "auto.components.PullRequestPage.resolvedThreadBy": [
-    "consistency"
-  ],
-  "auto.components.TaskPage.37d60046e3": [
-    "consistency"
-  ],
-  "auto.components.TaskPage.534a9c6017": [
-    "consistency"
-  ],
-  "auto.components.TaskPage.67d881244c": [
-    "consistency"
-  ],
-  "auto.components.TaskPage.8f06dbb9e5": [
-    "consistency"
-  ],
-  "auto.components.TaskPage.969e26577c": [
-    "consistency"
-  ],
-  "auto.components.TaskPage.9e03c17847": [
-    "consistency"
-  ],
-  "auto.components.TaskPage.b73717af92": [
-    "consistency"
-  ],
-  "auto.components.TaskPage.cc13109b5d": [
-    "consistency"
-  ],
-  "auto.components.TaskPage.e104fa3d3d": [
-    "consistency"
-  ],
-  "auto.components.WorktreeJumpPalette.f65d992a11": [
-    "consistency"
   ],
   "auto.components.activity.ActivityPrototypePage.22b22034bc": [
     "mainland:不可用"
@@ -65,74 +11,14 @@
   "auto.components.activity.ActivityPrototypePage.8de7c5beaa": [
     "mainland:不可用"
   ],
-  "auto.components.activity.ActivityPrototypePage.e3db9892f6": [
-    "consistency"
-  ],
-  "auto.components.activity.ActivityScopeFilterControls.hideAutomationCreated": [
-    "consistency"
-  ],
-  "auto.components.activity.ActivityScopeFilterControls.hideCliCreated": [
-    "consistency"
-  ],
-  "auto.components.activity.ActivityThreadContextMenu.markManyRead_other": [
-    "consistency"
-  ],
-  "auto.components.activity.ActivityThreadContextMenu.markManyUnread_other": [
-    "consistency"
-  ],
-  "auto.components.artifacts.ArtifactListFilterMenu.anyExpiry": [
-    "consistency"
-  ],
-  "auto.components.automations.AutomationDetail.active": [
-    "consistency"
-  ],
-  "auto.components.automations.AutomationListFilterMenu.491043ee45": [
-    "consistency"
-  ],
-  "auto.components.automations.AutomationPrecheckFields.c2a762a180": [
-    "consistency"
-  ],
   "auto.components.automations.AutomationRunsDashboard.historyUnavailable_other": [
     "mainland:不可用"
-  ],
-  "auto.components.automations.AutomationSchedulePicker.6b914c5fbb": [
-    "consistency"
   ],
   "auto.components.automations.AutomationsPage.e1bf9b1512": [
     "mainland:不可用"
   ],
-  "auto.components.automations.automationPageParts.never": [
-    "consistency"
-  ],
-  "auto.components.automations.listGroups.active": [
-    "consistency"
-  ],
-  "auto.components.browser-pane.markup.drawHintBadge": [
-    "consistency"
-  ],
-  "auto.components.dashboard.DashboardAgentRow.a41fb5376e": [
-    "mainland:詳情"
-  ],
-  "auto.components.dashboard.DashboardAgentRow.a743da52ff": [
-    "mainland:詳情"
-  ],
-  "auto.components.editor.CheckRunDetailsPanel.07eccfa397": [
-    "mainland:詳情"
-  ],
   "auto.components.editor.CheckRunDetailsPanel.a916648574": [
     "mainland:詳情"
-  ],
-  "auto.components.editor.CombinedDiffViewer.skippedConflictsExcluded_other": [
-    "consistency"
-  ],
-  "auto.components.editor.DiffViewer.593f2193f6": [
-    "consistency"
-  ],
-  "auto.components.editor.EditorViewToggle.4d6ccb7ba6": [
-    "consistency"
-  ],
-  "auto.components.editor.MarkdownTableOfContentsPanel.97ad46f11f": [
-    "consistency"
   ],
   "auto.components.editor.RichMarkdownEditor.citationLinkUnavailable": [
     "mainland:不可用"
@@ -140,53 +26,14 @@
   "auto.components.editor.richMarkdownHtmlSuperscriptLink.unavailableAriaLabel": [
     "mainland:不可用"
   ],
-  "auto.components.editor.useLocalImagePick.91d835dc88": [
-    "mainland:不可用"
-  ],
-  "auto.components.emulator.pane.emulator.pane.toolbar.e7a0d1897e": [
-    "consistency"
-  ],
-  "auto.components.feature.wall.FeatureWallSetupWorkflowActions.f0bbf7da77": [
-    "consistency"
-  ],
-  "auto.components.feature.wall.FullDiskAccessSetupPrompt.fa809e8ada": [
-    "consistency"
-  ],
-  "auto.components.feature.wall.WorkbenchAnimatedVisual.9923847785": [
-    "consistency"
-  ],
   "auto.components.feature.wall.agent.capability.setup.status.6d2b0a84e1": [
     "mainland:不可用"
   ],
   "auto.components.feature.wall.agents.orchestration.UsagePage.4dce5ca3aa": [
     "mainland:重置"
   ],
-  "auto.components.floating.terminal.FloatingTerminalOrchestrationDialog.f726054620": [
-    "consistency"
-  ],
-  "auto.components.github.pr.merge.state.bf5e4c6c92": [
-    "consistency"
-  ],
-  "auto.components.gitlab.gitlab.rate.limit.display.budget_scope_prefix": [
-    "consistency"
-  ],
   "auto.components.mobile.MobileRelayMintFailureNotice.unavailableTitle": [
     "mainland:不可用"
-  ],
-  "auto.components.mobile.slides.WorktreeListSlide.357a519567": [
-    "consistency"
-  ],
-  "auto.components.plugins.declarative.KeyValue.no": [
-    "consistency"
-  ],
-  "auto.components.repo.RepoCombobox.e7ed739236": [
-    "consistency"
-  ],
-  "auto.components.right.sidebar.AiVaultPanelControls.created": [
-    "consistency"
-  ],
-  "auto.components.right.sidebar.FileExplorerRow.a06551beee": [
-    "consistency"
   ],
   "auto.components.right.sidebar.GitHubPRStackMap.525259fa17": [
     "mainland:不可用"
@@ -194,26 +41,11 @@
   "auto.components.right.sidebar.PluginPanel.unavailable": [
     "mainland:不可用"
   ],
-  "auto.components.right.sidebar.PortsPanel.c9d106547a": [
-    "consistency"
-  ],
   "auto.components.right.sidebar.SourceControl.715d229c86": [
     "mainland:不可用"
   ],
   "auto.components.right.sidebar.SourceControl.9e5ccd00aa": [
     "mainland:不可用"
-  ],
-  "auto.components.right.sidebar.SourceControl.b656381c18": [
-    "consistency"
-  ],
-  "auto.components.right.sidebar.SourceControl.eef5446523": [
-    "consistency"
-  ],
-  "auto.components.right.sidebar.checks.panel.content.actionRequiredHint": [
-    "consistency"
-  ],
-  "auto.components.right.sidebar.checks.panel.content.e15a8b77ef": [
-    "consistency"
   ],
   "auto.components.right.sidebar.checks.panel.review.cli.title": [
     "mainland:不可用"
@@ -230,20 +62,11 @@
   "auto.components.right.sidebar.checks.panel.review.untyped.title": [
     "mainland:不可用"
   ],
-  "auto.components.right.sidebar.checks.panel.runTime.started": [
-    "consistency"
-  ],
   "auto.components.right.sidebar.github.refresh.error.copy.79aa06bb2c": [
     "mainland:不可用"
   ],
   "auto.components.right.sidebar.github.refresh.error.copy.8c77434d6f": [
     "mainland:重置"
-  ],
-  "auto.components.right.sidebar.gitlab.mr.merge.state.2c61100b3a": [
-    "consistency"
-  ],
-  "auto.components.right.sidebar.gitlab.mr.merge.state.4ecc0d90ee": [
-    "consistency"
   ],
   "auto.components.right.sidebar.pull.policy.notice.body": [
     "mainland:拉取"
@@ -262,9 +85,6 @@
   ],
   "auto.components.right.sidebar.source.control.dropdown.items.pullCount_other": [
     "mainland:拉取"
-  ],
-  "auto.components.right.sidebar.source.control.dropdown.items.statusPushFirst": [
-    "consistency"
   ],
   "auto.components.right.sidebar.source.control.dropdown.items.syncCounts": [
     "mainland:拉取"
@@ -287,9 +107,6 @@
   "auto.components.right.sidebar.source.control.dropdown.items.titleTryFastForwardPull": [
     "mainland:拉取"
   ],
-  "auto.components.right.sidebar.source.control.primary.action.16aee3a5c1": [
-    "consistency"
-  ],
   "auto.components.right.sidebar.source.control.primary.action.d64292a938": [
     "mainland:拉取"
   ],
@@ -302,35 +119,11 @@
   "auto.components.rightSidebar.parentPrChecks.rowSummary.detailsUnavailable": [
     "mainland:詳情"
   ],
-  "auto.components.rightSidebar.parentPrChecks.rowSummary.failingCount": [
-    "consistency"
-  ],
-  "auto.components.rightSidebar.parentPrChecks.rowSummary.pendingCount": [
-    "consistency"
-  ],
-  "auto.components.settings.AgentRuntimeSetting.wslUnavailable": [
-    "consistency"
-  ],
-  "auto.components.settings.BaseRefPicker.a4a9372eb2": [
-    "consistency"
-  ],
-  "auto.components.settings.BrowserPane.612f7f6861": [
-    "consistency"
-  ],
-  "auto.components.settings.BrowserUseSkillStep.0871b6998d": [
-    "consistency"
-  ],
   "auto.components.settings.CopilotAccountsSection.signedOutHelp": [
     "mainland:點擊"
   ],
   "auto.components.settings.CursorAccountsSection.usageDescription": [
     "mainland:重置"
-  ],
-  "auto.components.settings.DefaultWindowsProjectRuntimeSetting.distroRequired": [
-    "consistency"
-  ],
-  "auto.components.settings.DeveloperPermissionsPane.bfa3402305": [
-    "consistency"
   ],
   "auto.components.settings.GitPane.prAutoRefreshHintOff": [
     "mainland:點擊"
@@ -338,32 +131,8 @@
   "auto.components.settings.HiddenExperimentalGroup.b09f24a51d": [
     "mainland:渲染"
   ],
-  "auto.components.settings.MobilePairingSetupSection.step2RelayDescription": [
-    "consistency"
-  ],
-  "auto.components.settings.MobilePane.pairingQrError": [
-    "consistency"
-  ],
-  "auto.components.settings.RepositorySourceControlAiHostedReviewDefaults.14f1eb99d0": [
-    "consistency"
-  ],
-  "auto.components.settings.RuntimeAccessGrantList.createdAt": [
-    "consistency"
-  ],
-  "auto.components.settings.Settings.b79b5b31e9": [
-    "mainland:渲染"
-  ],
-  "auto.components.settings.SettingsSearchableSelect.noMatches": [
-    "consistency"
-  ],
-  "auto.components.settings.TaskSourceShowInTasksStep.shown": [
-    "consistency"
-  ],
   "auto.components.settings.TasksPane.connectionCheckUnavailable": [
     "mainland:詳情"
-  ],
-  "auto.components.settings.TerminalPane.16753eea48": [
-    "consistency"
   ],
   "auto.components.settings.TerminalPane.2fba319f21": [
     "mainland:渲染"
@@ -373,9 +142,6 @@
   ],
   "auto.components.settings.TerminalPane.e0996d141a": [
     "mainland:渲染"
-  ],
-  "auto.components.settings.TerminalPane.e7aec1fd60": [
-    "consistency"
   ],
   "auto.components.settings.TerminalPane.f07dfb4466": [
     "mainland:渲染"
@@ -389,278 +155,35 @@
   "auto.components.settings.ZcodePlanAccountsSection.resetIn": [
     "mainland:重置"
   ],
-  "auto.components.settings.accounts.search.25591bf95b": [
-    "consistency"
-  ],
-  "auto.components.settings.accounts.search.38d22ff8d6": [
-    "consistency"
-  ],
-  "auto.components.settings.appearance.search.4d5b9427b5": [
-    "consistency"
-  ],
-  "auto.components.settings.appearance.search.showPinnedWorktreesInGroups.description": [
-    "consistency"
-  ],
-  "auto.components.settings.appearance.search.showPinnedWorktreesInGroups.title": [
-    "consistency"
-  ],
-  "auto.components.settings.browser.search.0628d5943b": [
-    "consistency"
-  ],
-  "auto.components.settings.browser.search.4e0fdf0a3f": [
-    "consistency"
-  ],
-  "auto.components.settings.browser.use.search.2fb24d17db": [
-    "consistency"
-  ],
-  "auto.components.settings.commit.message.ai.search.0b946b2abe": [
-    "consistency"
-  ],
-  "auto.components.settings.commit.message.ai.search.18b6d38835": [
-    "consistency"
-  ],
-  "auto.components.settings.commit.message.ai.search.24dbdfca78": [
-    "consistency"
-  ],
-  "auto.components.settings.commit.message.ai.search.37c65bbb44": [
-    "consistency"
-  ],
-  "auto.components.settings.editorTypography.ligaturesAutoDisabled": [
-    "consistency"
-  ],
-  "auto.components.settings.experimental.search.6b5a56ac35": [
-    "consistency"
-  ],
-  "auto.components.settings.experimental.search.agentDashboard.description": [
-    "consistency"
-  ],
-  "auto.components.settings.experimental.search.agentHibernation.title": [
-    "consistency"
-  ],
-  "auto.components.settings.general.search.005be5c699": [
-    "consistency"
-  ],
-  "auto.components.settings.general.search.36a72f0d9e": [
-    "consistency"
-  ],
-  "auto.components.settings.general.search.4497e2e2bb": [
-    "consistency"
-  ],
-  "auto.components.settings.general.search.716a4dfb1f": [
-    "consistency"
-  ],
-  "auto.components.settings.general.search.867dddea41": [
-    "consistency"
-  ],
-  "auto.components.settings.general.search.8ea61ad55c": [
-    "consistency"
-  ],
-  "auto.components.settings.general.search.collapseUnchangedDesc": [
-    "consistency"
-  ],
-  "auto.components.settings.general.search.dec71988f0": [
-    "consistency"
-  ],
-  "auto.components.settings.general.search.e53d585ed6": [
-    "consistency"
-  ],
-  "auto.components.settings.general.search.markdownSourceKw": [
-    "consistency"
-  ],
-  "auto.components.settings.git.search.1139f61512": [
-    "consistency"
-  ],
-  "auto.components.settings.git.search.1d2fae1fa2": [
-    "consistency"
-  ],
-  "auto.components.settings.git.search.2b4a72885d": [
-    "consistency"
-  ],
-  "auto.components.settings.git.search.5ecd91c5ef": [
-    "consistency"
-  ],
-  "auto.components.settings.git.search.compareAgainstUpstreamDescription": [
-    "consistency"
-  ],
-  "auto.components.settings.input.search.874d88f4a6": [
-    "consistency"
-  ],
-  "auto.components.settings.linear.agent.skill.install.cta.copiedCommand": [
-    "consistency"
-  ],
-  "auto.components.settings.orcaAccount.relayDescription": [
-    "consistency"
-  ],
-  "auto.components.settings.repository.search.5e9445bbfd": [
-    "consistency"
-  ],
-  "auto.components.settings.repository.search.883aad2801": [
-    "consistency"
-  ],
-  "auto.components.settings.repository.search.a1f3a2bd47": [
-    "consistency"
-  ],
-  "auto.components.settings.repository.search.d141897c90": [
-    "consistency"
-  ],
-  "auto.components.settings.repository.search.ed885e589f": [
-    "consistency"
-  ],
-  "auto.components.settings.repository.search.externalWorktreesDescription": [
-    "consistency"
-  ],
-  "auto.components.settings.repository.search.f571081ec4": [
-    "consistency"
-  ],
-  "auto.components.settings.repository.search.keepForkUpToDateDescription": [
-    "consistency"
-  ],
-  "auto.components.settings.repository.search.projectRuntimeDescription": [
-    "consistency"
-  ],
-  "auto.components.settings.settingOwnership.clientDefault": [
-    "consistency"
-  ],
-  "auto.components.settings.shortcuts.search.ebd7d81e1d": [
-    "consistency"
-  ],
-  "auto.components.settings.sshHostServer.linkedProjects_other": [
-    "consistency"
-  ],
-  "auto.components.settings.sshHostServer.olderTerminals_other": [
-    "consistency"
-  ],
-  "auto.components.settings.tasks.search.44083ae418": [
-    "consistency"
-  ],
-  "auto.components.settings.terminal.search.6eaf7ee0e4": [
-    "consistency"
-  ],
   "auto.components.settings.terminal.search.893aa92997": [
     "mainland:渲染"
   ],
   "auto.components.settings.terminal.search.8f9f953de7": [
     "mainland:渲染"
   ],
-  "auto.components.settings.terminal.search.9bd7229927": [
-    "consistency"
-  ],
   "auto.components.settings.terminal.search.bc7ae1f7c0": [
     "mainland:渲染"
-  ],
-  "auto.components.settings.terminal.search.f7d56b6281": [
-    "consistency"
   ],
   "auto.components.settings.terminal.search.fffa9ab980": [
     "mainland:渲染"
   ],
-  "auto.components.settings.terminal.search.match_dark_mode_title": [
-    "consistency"
-  ],
-  "auto.components.settings.terminal.search.rows": [
-    "consistency"
-  ],
-  "auto.components.settings.terminal.search.scrollSpeed.description": [
-    "consistency"
-  ],
-  "auto.components.settings.voice.pane.search.064a9bd94a": [
-    "consistency"
-  ],
-  "auto.components.setup.guide.SetupGuideModal.3598a3ca0c": [
-    "consistency"
-  ],
-  "auto.components.sidebar.AddRemoteHostDialog.linkDestination": [
-    "consistency"
-  ],
-  "auto.components.sidebar.AddRemoteHostDialog.sshDescription": [
-    "consistency"
-  ],
-  "auto.components.sidebar.AddRepoRemoteStep.35831a7312": [
-    "consistency"
-  ],
-  "auto.components.sidebar.AddRepoServerStartStep.867692f505": [
-    "consistency"
-  ],
-  "auto.components.sidebar.AddRepoSteps.69f5b5380d": [
-    "consistency"
-  ],
   "auto.components.sidebar.AutoRenameFailedDialog.74fc00776f": [
     "mainland:詳情"
-  ],
-  "auto.components.sidebar.HostSectionHeaderMenu.6b7c8d9e10": [
-    "consistency"
-  ],
-  "auto.components.sidebar.RemoteFileBrowser.parentFolder": [
-    "consistency"
   ],
   "auto.components.sidebar.RepoScanUnavailableIndicator.wslStartAndScanHint": [
     "mainland:點擊"
   ],
-  "auto.components.sidebar.SidebarHeader.92154beb7e": [
-    "consistency"
-  ],
-  "auto.components.sidebar.SidebarNav.c86d83b5c3": [
-    "consistency"
-  ],
-  "auto.components.sidebar.SidebarWorkspaceOptionsMenu.26c71e536c": [
-    "consistency"
-  ],
-  "auto.components.sidebar.SidebarWorkspaceOptionsMenu.8d62c68b35": [
-    "consistency"
-  ],
-  "auto.components.sidebar.SidebarWorkspaceOptionsMenu.dc0bb670bc": [
-    "consistency"
-  ],
-  "auto.components.sidebar.WorkspaceKanbanDrawer.e9f0a1b2c3": [
-    "consistency"
-  ],
-  "auto.components.sidebar.useAddRepoNestedImportFlow.680cac2c82": [
-    "consistency"
-  ],
-  "auto.components.sidebar.workspace.status.93ac840dcb": [
-    "consistency"
-  ],
   "auto.components.skills.SkillRow.viewDetails": [
     "mainland:詳情"
   ],
-  "auto.components.skills.install.agentsNone": [
-    "consistency"
-  ],
-  "auto.components.skills.sourceKind.home": [
-    "consistency"
-  ],
-  "auto.components.star.nag.StarNagToastHost.starring": [
-    "consistency"
-  ],
   "auto.components.stats.GrokUsagePane.f6b7c8d9e0": [
     "mainland:重置"
-  ],
-  "auto.components.stats.GrokUsagePane.g8h9i0j1k2": [
-    "consistency"
-  ],
-  "auto.components.stats.UsageBreakdownSection.7765a4c3e1": [
-    "consistency"
-  ],
-  "auto.components.stats.usage.overview.sections.tokenTotal": [
-    "consistency"
-  ],
-  "auto.components.status.bar.AccountSwitchList.left": [
-    "consistency"
-  ],
-  "auto.components.status.bar.CaffeinateStatusSegment.active": [
-    "consistency"
-  ],
-  "auto.components.status.bar.CaffeinateStatusSegment.inactive": [
-    "consistency"
   ],
   "auto.components.status.bar.ResourceUsageStatusSegment.d406915b78": [
     "mainland:渲染"
   ],
   "auto.components.status.bar.StatusBar.25d8bbde69": [
     "mainland:重置"
-  ],
-  "auto.components.status.bar.StatusBar.ff0fbe9311": [
-    "consistency"
   ],
   "auto.components.status.bar.UpdateStatusSegment.2201df6987": [
     "mainland:詳情"
@@ -677,53 +200,8 @@
   "auto.components.status.bar.ports.status.popover.rows.f2b813345f": [
     "mainland:不可用"
   ],
-  "auto.components.status.bar.tooltip.a7517cccb6": [
-    "mainland:不可用"
-  ],
   "auto.components.status.bar.tooltip.bf2e739f18": [
     "mainland:不可用"
-  ],
-  "auto.components.tab.bar.TabBarCreateEntry.2c38630a01": [
-    "consistency"
-  ],
-  "auto.components.tab.bar.TabBarCreateEntry.4f0d9a71c2": [
-    "consistency"
-  ],
-  "auto.components.tab.bar.TabBarCreateEntry.7cdf8ee0c8": [
-    "consistency"
-  ],
-  "auto.components.tab.bar.TabBarCreateEntry.d7d496a451": [
-    "consistency"
-  ],
-  "auto.components.tab.bar.TabBarQuickCommandsButton.3220e2da27": [
-    "consistency"
-  ],
-  "auto.components.tab.bar.tab.create.menu.options.14965cc123": [
-    "consistency"
-  ],
-  "auto.components.tab.bar.tab.create.menu.options.1baeb07c17": [
-    "consistency"
-  ],
-  "auto.components.tab.bar.tab.create.menu.options.4f23f4d01d": [
-    "consistency"
-  ],
-  "auto.components.tab.bar.tab.create.menu.options.6d0e6a4b7a": [
-    "consistency"
-  ],
-  "auto.components.tab.bar.tab.create.menu.options.7ecdc5ef08": [
-    "consistency"
-  ],
-  "auto.components.tab.bar.tab.create.menu.options.a094576900": [
-    "consistency"
-  ],
-  "auto.components.tab.bar.tab.create.menu.options.fb50e3d874": [
-    "consistency"
-  ],
-  "auto.components.terminal.pane.TerminalContextMenu.20e565d865": [
-    "consistency"
-  ],
-  "auto.components.terminal.pane.TerminalContextMenu.98bccf4fa2": [
-    "consistency"
   ],
   "auto.components.terminal.pane.osc52.clipboard.failed.toast.84c938ffa2": [
     "mainland:點擊"
@@ -731,92 +209,11 @@
   "auto.components.terminal.pane.osc52.clipboard.failed.toast.de286dcfe1": [
     "mainland:點擊"
   ],
-  "auto.components.terminal.pane.terminal.agent.session.fork.373a3103e7": [
-    "consistency"
-  ],
-  "auto.components.terminal.pane.terminal.drop.handler.ce8248b835": [
-    "consistency"
-  ],
-  "auto.components.workspace.cleanup.candidateRow.collapseDetails": [
-    "consistency"
-  ],
-  "auto.components.workspace.cleanup.candidateRow.expandDetails": [
-    "consistency"
-  ],
-  "auto.components.worktree.creation.WorktreeCreationPanel.a3346fc6ed": [
-    "consistency"
-  ],
-  "auto.hooks.useComposerState.dropPartiallyAttached_other": [
-    "consistency"
-  ],
   "auto.hooks.useComposerState.folderWorkspaceCreateFailedMessage": [
     "mainland:詳情"
   ],
-  "auto.hooks.useGlobalFileDrop.nativeDropTempCopyFailed_other": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.31e57d1c70": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.33a5e1d597": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.42ae40842f": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.4a728cd56b": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.65ec7d1968": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.8400cfe1c1": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.ab4b21b58e": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.artifactsDescription": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.automationsDescription": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.c33bfd664c": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.d72a58b5b9": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.dcd0d9b74f": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.devDescription": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.devSearchNotificationPlayground": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.linearDescription": [
-    "consistency"
-  ],
-  "auto.hooks.useSettingsNavigationMetadata.projectHostsSummary": [
-    "consistency"
-  ],
-  "auto.lib.agent.catalog.9e2a9bb87b": [
-    "consistency"
-  ],
-  "auto.lib.fileOwnerRuntimeTarget.unresolved": [
-    "consistency"
-  ],
-  "auto.lib.linear.issue.workspace.open.4f2c1d8a3b": [
-    "consistency"
-  ],
   "auto.lib.projectSkillRuntime.distroMissing": [
     "mainland:不可用"
-  ],
-  "auto.lib.rateLimits.errors.claudeUsageUnavailable": [
-    "consistency"
   ],
   "auto.lib.updateCheckClickOptions.localMacBuildHint": [
     "mainland:點擊"
@@ -826,42 +223,6 @@
   ],
   "auto.lib.workspacePortBrowserOpen.systemBrowserHint": [
     "mainland:點擊"
-  ],
-  "auto.store.slices.editor.51f15c37d3": [
-    "consistency"
-  ],
-  "auto.store.slices.editor.checkRunDetailsUnavailable": [
-    "consistency"
-  ],
-  "auto.store.slices.editor.gitOperationTarget.unresolvedHost": [
-    "consistency"
-  ],
-  "auto.store.slices.repos.a8e4b3af5b": [
-    "consistency"
-  ],
-  "auto.store.slices.repos.presenceProfileOverflow": [
-    "consistency"
-  ],
-  "bots.automations.next": [
-    "consistency"
-  ],
-  "bots.avatar.generate.generating": [
-    "consistency"
-  ],
-  "bots.chats.newTag": [
-    "consistency"
-  ],
-  "bots.composio.connect": [
-    "consistency"
-  ],
-  "bots.composio.connected": [
-    "consistency"
-  ],
-  "bots.composio.disconnect": [
-    "consistency"
-  ],
-  "bots.composio.reconnect": [
-    "consistency"
   ],
   "bots.failures.groupBotGone": [
     "mainland:不可用"
@@ -878,236 +239,17 @@
   "bots.failures.toolSignInEnded": [
     "mainland:點擊"
   ],
-  "bots.firstScreen.namesMore": [
-    "consistency"
-  ],
-  "bots.github.account.reconnect": [
-    "consistency"
-  ],
-  "bots.google.disconnect.confirm": [
-    "consistency"
-  ],
-  "bots.google.setDefault": [
-    "consistency"
-  ],
-  "bots.groups.needsLocalBot": [
-    "consistency"
-  ],
-  "bots.linear.account.reconnect": [
-    "consistency"
-  ],
-  "bots.lookSteps.slackChannel": [
-    "consistency"
-  ],
-  "bots.new.colorSky": [
-    "consistency"
-  ],
-  "bots.new.parts.automations_one": [
-    "consistency"
-  ],
-  "bots.new.parts.automations_other": [
-    "consistency"
-  ],
-  "bots.page.serverDownTitle": [
-    "consistency"
-  ],
-  "bots.row.deleteTitle": [
-    "consistency"
-  ],
-  "bots.row.replying": [
-    "consistency"
-  ],
-  "bots.settingsPage.active": [
-    "consistency"
-  ],
-  "bots.settingsView.pathCopied": [
-    "consistency"
-  ],
-  "bots.templates.issue-triage.events.issue-opened.trigger": [
-    "consistency"
-  ],
-  "bots.templates.release.name": [
-    "consistency"
-  ],
-  "bots.templates.spec-drafts.reports": [
-    "consistency"
-  ],
-  "bots.templates.stateNotConnected": [
-    "consistency"
-  ],
-  "bots.templates.unreviewed-work.reports": [
-    "consistency"
-  ],
-  "bots.templates.workspace-cleanup.reports": [
-    "consistency"
-  ],
-  "bots.tools.signInFailure.denied": [
-    "consistency"
-  ],
-  "bots.upNext.newCount": [
-    "consistency"
-  ],
-  "bots.webhooks.calls.started": [
-    "consistency"
-  ],
-  "bots.webhooks.copiedKey": [
-    "consistency"
-  ],
-  "bots.webhooks.copiedUrl": [
-    "consistency"
-  ],
-  "bots.webhooks.copyKey": [
-    "consistency"
-  ],
-  "bots.webhooks.status.orphaned": [
-    "consistency"
-  ],
-  "bots.webhooks.where.and": [
-    "consistency"
-  ],
-  "browser.annotatePalette.noteCount": [
-    "consistency"
-  ],
-  "browser.annotatePalette.positionTop": [
-    "consistency"
-  ],
-  "browser.grabToast.cutElements_one": [
-    "consistency"
-  ],
-  "browser.newTab.removeSuggestion": [
-    "consistency"
-  ],
-  "components.agentNotes.targetSelected": [
-    "consistency"
-  ],
-  "components.agentSessionContinuation.noAgents": [
-    "consistency"
-  ],
-  "components.bots.toolSignIn.address": [
-    "consistency"
-  ],
   "components.link.routing.preference.dialog.shortcutSummary": [
     "mainland:點擊"
-  ],
-  "components.native-chat.agentMessage.kind.started": [
-    "consistency"
-  ],
-  "components.native-chat.agentMessage.row.notSentYet": [
-    "consistency"
-  ],
-  "components.native-chat.agentMessage.row.started": [
-    "consistency"
-  ],
-  "components.native-chat.antigravityAuth.detected": [
-    "consistency"
-  ],
-  "components.native-chat.automationRun.noDeadline": [
-    "consistency"
-  ],
-  "components.native-chat.automationRun.what.github.review_requested": [
-    "consistency"
-  ],
-  "components.native-chat.automationSaved.recentRuns": [
-    "consistency"
-  ],
-  "components.native-chat.backgroundTasks.stateBlockedCount": [
-    "consistency"
-  ],
-  "components.native-chat.backgroundTasks.stateMonitoringCount": [
-    "consistency"
-  ],
-  "components.native-chat.backgroundTasks.stateWaitingCount": [
-    "consistency"
-  ],
-  "components.native-chat.botCreateOffer.does": [
-    "consistency"
-  ],
-  "components.native-chat.botCreateOffer.takesOver": [
-    "consistency"
-  ],
-  "components.native-chat.composer.noModelsMatch": [
-    "consistency"
-  ],
-  "components.native-chat.composer.previewQueue": [
-    "consistency"
-  ],
-  "components.native-chat.composer.worktreeNotReady": [
-    "consistency"
-  ],
-  "components.native-chat.connectorOffer.connected": [
-    "consistency"
-  ],
-  "components.native-chat.failureWords.theAgent": [
-    "consistency"
   ],
   "components.native-chat.githubPeek.retryKeyHint": [
     "mainland:不可用"
   ],
-  "components.native-chat.loadEarlier": [
-    "consistency"
-  ],
-  "components.native-chat.newRowsMarker": [
-    "consistency"
-  ],
-  "components.native-chat.notices.plan": [
-    "consistency"
-  ],
-  "components.native-chat.queuedMessages.moreRows": [
-    "consistency"
-  ],
-  "components.native-chat.queuedMessages.steer": [
-    "consistency"
-  ],
-  "components.native-chat.status.thinking": [
-    "consistency"
-  ],
   "components.native-chat.status.toggleDetails": [
     "mainland:詳情"
   ],
-  "components.native-chat.tool.row.editing": [
-    "consistency"
-  ],
-  "components.native-chat.tool.row.read": [
-    "consistency"
-  ],
-  "components.native-chat.workerDock.runningCount": [
-    "consistency"
-  ],
-  "components.settings.terminal.search.ansi": [
-    "consistency"
-  ],
-  "components.settings.terminal.search.typing": [
-    "consistency"
-  ],
-  "components.settings.voice.cleanup.title": [
-    "consistency"
-  ],
-  "components.settings.voice.keepLoaded.never": [
-    "consistency"
-  ],
-  "components.settings.workspaceCleanup.listSeparator": [
-    "consistency"
-  ],
-  "components.settings.workspaceCleanup.reason.automationRun": [
-    "consistency"
-  ],
-  "components.toastFallbacks.dropPathsTooLarge": [
-    "consistency"
-  ],
-  "components.workspace.cleanup.browse.locked": [
-    "consistency"
-  ],
-  "components.workspace.cleanup.browse.prunable": [
-    "consistency"
-  ],
-  "components.workspace.cleanup.browse.reviewProvider": [
-    "consistency"
-  ],
   "dashboardPopout.recoverableError.description": [
     "mainland:渲染"
-  ],
-  "dashboardPopout.settingsTooltip": [
-    "consistency"
   ],
   "editor.gitBlame.openCommitHint": [
     "mainland:點擊"
@@ -1115,113 +257,8 @@
   "emulator.errors.deviceHubInputBlocked": [
     "mainland:點擊"
   ],
-  "emulator.errors.simulatorToolsUnavailable": [
-    "consistency"
-  ],
-  "emulator.opening.ask": [
-    "consistency"
-  ],
-  "featureTips.botsTeammate.nextPage": [
-    "consistency"
-  ],
-  "featureTips.botsTeammate.previousPage": [
-    "consistency"
-  ],
-  "featureTips.cmdJPalette.description": [
-    "consistency"
-  ],
-  "featureTips.sessionSearch.description": [
-    "consistency"
-  ],
-  "featureTips.voice.description": [
-    "consistency"
-  ],
-  "featureTips.voice.title": [
-    "consistency"
-  ],
-  "jira.workspace.mode": [
-    "consistency"
-  ],
-  "keybindings.title.23350d5072": [
-    "consistency"
-  ],
-  "keybindings.title.69b2b72c98": [
-    "consistency"
-  ],
-  "keybindings.title.9cb1023d40": [
-    "consistency"
-  ],
-  "keybindings.title.e0d7e6b665": [
-    "consistency"
-  ],
-  "projectViews.error.requestInvalid": [
-    "consistency"
-  ],
-  "resourceManager.memory": [
-    "consistency"
-  ],
-  "resourceManager.pty.binding": [
-    "consistency"
-  ],
-  "resourceManager.stale": [
-    "consistency"
-  ],
-  "settings.about.channel.title": [
-    "consistency"
-  ],
-  "settings.about.servers.failedCount": [
-    "consistency"
-  ],
-  "settings.about.status.notes": [
-    "consistency"
-  ],
-  "settings.appearance.appIcon.importErrors.unreadable": [
-    "consistency"
-  ],
   "settings.appearance.statusBar.gitBlameToggleDescription": [
     "mainland:點擊"
-  ],
-  "settings.appearance.worktreeCardStyle.minimal": [
-    "consistency"
-  ],
-  "settings.automaticUpdates.teamRequired": [
-    "consistency"
-  ],
-  "settings.bots.active": [
-    "consistency"
-  ],
-  "settings.bots.memoryTabs.history": [
-    "consistency"
-  ],
-  "settings.bots.slackConnected": [
-    "consistency"
-  ],
-  "settings.bots.soulRead": [
-    "consistency"
-  ],
-  "settings.bots.tools.details.savedPlaceholder": [
-    "consistency"
-  ],
-  "settings.browser.profileScope.optionShared": [
-    "consistency"
-  ],
-  "settings.mcpServers.connection.title": [
-    "consistency"
-  ],
-  "settings.mcpServers.found.actions": [
-    "consistency"
-  ],
-  "settings.notifications.dockUnreadBadge.search.badge": [
-    "consistency"
-  ],
-  "sidebar.agentSummary.state.blocked": [
-    "consistency"
-  ],
-  "sidebar.cardSlot.monitoring": [
-    "consistency"
-  ],
-  "sidebar.createProject.errors.nameEmpty": [
-    "consistency"
   ],
   "sourceControl.remoteError.failedWithDetail.pull": [
     "mainland:拉取"
@@ -1246,41 +283,5 @@
   ],
   "sourceControl.remoteError.untrackedFilesBlocked.pull": [
     "mainland:拉取"
-  ],
-  "sparsePreset.retryLoad": [
-    "consistency"
-  ],
-  "statusBar.attention.needAttention_one": [
-    "consistency"
-  ],
-  "statusBar.attention.updatesCount_one": [
-    "consistency"
-  ],
-  "tabBar.createRow.hiddenLabel": [
-    "consistency"
-  ],
-  "taskProviders.jira.connectionFailed": [
-    "consistency"
-  ],
-  "taskProviders.linear.connect": [
-    "consistency"
-  ],
-  "taskProviders.linear.connectionFailed": [
-    "consistency"
-  ],
-  "workspaceSpace.changes.empty": [
-    "consistency"
-  ],
-  "workspaceSpace.compact.notScanned": [
-    "consistency"
-  ],
-  "worktreeJumpPalette.filter.removeChip": [
-    "consistency"
-  ],
-  "worktreeJumpPalette.linearIssue.loadingHint": [
-    "consistency"
-  ],
-  "wslMove.orchestrator.move": [
-    "consistency"
   ]
 }
